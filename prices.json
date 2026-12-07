@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T05:53:19+00:00",
+ "updated": "2026-12-07T05:53:17+00:00",
  "usage": {
-  "month": "2026-11",
-  "tavily_credits": 403,
+  "month": "2026-12",
+  "tavily_credits": 105,
   "budget": 900
  },
  "albums": {
@@ -11,54 +11,6 @@
    "artist": "Fugees",
    "title": "The Score",
    "offers": [
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Amazon.nl",
-     "url": "https://www.amazon.nl/-/en/Score-Fugees/dp/B07G1YPK23",
-     "price": 28.99,
-     "shipping": 0.0,
-     "shipping_estimated": false,
-     "total": 28.99,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/0889854345013-3732312",
-     "price": 24.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 29.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
     {
      "variant": {
       "label": "Zwart",
@@ -78,10 +30,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 31.99,
-     "edition": "2LP",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -93,19 +45,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://www.jpc.de/ff/fugees",
-     "price": 18.99,
-     "shipping": 12.5,
+     "shop": "Velvet Music",
+     "url": "https://www.velvetmusic.nl/collections/vendors?q=fugees",
+     "price": 26.99,
+     "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 31.49,
+     "total": 31.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
      "edition": null,
      "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -127,10 +79,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 34.99,
-     "edition": "2LP",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -142,43 +94,91 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Tradera",
-     "url": "https://www.tradera.com/nl/item/210813/758606999/fugees-the-score-ny-inplastad-2-lp",
-     "price": 28.46,
-     "shipping": 10.35,
+     "shop": "JPC",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fugees-score/hnum/5088349",
+     "price": 37.99,
+     "shipping": 0.0,
      "shipping_estimated": false,
-     "total": 38.81,
+     "total": 37.99,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "2 LPs",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "HHV",
+     "url": "https://www.hhv.de/en/records/item/the-fugees-the-score-564631",
+     "price": 28.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 41.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "1996 EU Reissue",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/extra-info-coloured-vinyl",
+     "price": 39.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 44.9,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 44.95,
+     "edition": "2 LPs",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Platomania",
+     "url": "https://www.platomania.nl/article/6288156/the_score_coloured/fugees",
+     "price": 39.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 44.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
      "edition": null,
      "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Orange Marbled Vinyl",
-      "key": "marble:#E07B24",
-      "colors": [
-       "#E07B24"
-      ],
-      "pattern": "marble"
-     },
-     "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fugees-score-coloured/hnum/8717763",
-     "price": 31.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 44.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Limited Edition",
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -202,7 +202,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -214,19 +214,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fugees-score-coloured/hnum/8717763",
-     "price": 37.99,
-     "shipping": 12.5,
+     "shop": "Velvet Music",
+     "url": "https://www.velvetmusic.nl/en/products/fugees-the-score-lp",
+     "price": 39.99,
+     "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 50.49,
+     "total": 44.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "2 LPs",
+     "edition": null,
      "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -238,19 +238,67 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://jpc.de/jpcng/poprock/detail/-/art/fugees-score/hnum/5088349",
-     "price": 37.99,
-     "shipping": 12.5,
+     "shop": "Platomania",
+     "url": "https://www.platomania.nl/article/6119149/refugee_camp_bootleg_versions/fugees",
+     "price": 39.99,
+     "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 50.49,
+     "total": 44.94,
      "condition": "new",
-     "is_sale": true,
-     "original_price": 42.99,
-     "edition": "2 LPs",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
      "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Sounds Recordstore Venlo",
+     "url": "https://www.sounds-venlo.nl/fugees-the-score-coloured-0190758835013",
+     "price": 39.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 44.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "2-LP",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Vinyleers",
+     "url": "https://vinyleers.com/en/products/fugees-tranzlator-crew-blunted-on-reality-lp-album-re?pr_prod_strat=e5_desc&pr_rec_id=cb3d66ea5&pr_rec_pid=9441234944349&pr_ref_pid=9324707774813&pr_seq=uniform",
+     "price": 71.49,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 76.44,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "RE",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -261,11 +309,11 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 8,
+     "count": 11,
      "best": {
-      "shop": "Amazon.nl",
-      "url": "https://www.amazon.nl/-/en/Score-Fugees/dp/B07G1YPK23",
-      "total": 28.99,
+      "shop": "North End Haarlem",
+      "url": "https://www.northendhaarlem.nl/a-12706336/aanbiedingen/the-fugees-score-2lp",
+      "total": 29.94,
       "condition": "new"
      },
      "thumb": null
@@ -286,22 +334,6 @@
       "condition": "new"
      },
      "thumb": null
-    },
-    {
-     "label": "Orange Marbled Vinyl",
-     "key": "marble:#E07B24",
-     "colors": [
-      "#E07B24"
-     ],
-     "pattern": "marble",
-     "count": 1,
-     "best": {
-      "shop": "jpc.de",
-      "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fugees-score-coloured/hnum/8717763",
-      "total": 44.49,
-      "condition": "new"
-     },
-     "thumb": null
     }
    ],
    "cover": "https://i.discogs.com/sUC-OcPFlR1nXz8VFp1eBUbrdSKSQVM7TYGPAkDgTpg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTk1/OTUtMTQ2ODYxMTk2/OC01MjM2LmpwZWc.jpeg",
@@ -315,23 +347,23 @@
      "pattern": "solid"
     },
     "thumb": null,
-    "shop": "Amazon.nl",
-    "url": "https://www.amazon.nl/-/en/Score-Fugees/dp/B07G1YPK23",
-    "price": 28.99,
-    "shipping": 0.0,
-    "shipping_estimated": false,
-    "total": 28.99,
+    "shop": "North End Haarlem",
+    "url": "https://www.northendhaarlem.nl/a-12706336/aanbiedingen/the-fugees-score-2lp",
+    "price": 24.99,
+    "shipping": 4.95,
+    "shipping_estimated": true,
+    "total": 29.94,
     "condition": "new",
-    "is_sale": false,
-    "original_price": null,
+    "is_sale": true,
+    "original_price": 31.99,
     "edition": null,
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:44:53+00:00",
+   "checked": "2026-12-07T05:45:11+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:44:53+00:00",
+   "web_checked": "2026-12-07T05:45:11+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -357,6 +389,11 @@
      "date": "2026-11-30",
      "total": 28.99,
      "shop": "Amazon.nl"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 29.94,
+     "shop": "North End Haarlem"
     }
    ],
    "lowest_ever": 24.93,
@@ -389,7 +426,7 @@
    "barcodes": [
     "887654009111",
     "0887654009111",
-    "194397936919"
+    "194397508918"
    ],
    "discogs_url": "https://www.discogs.com/master/124666",
    "search_log": [
@@ -399,17 +436,12 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/concerto-top-5-lijstjes",
-     "shop": "platomania.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://recordsonvinyl.nl/en/products/fugees-the-score-2-lps",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/collections/50-jaar-hip-hop",
+     "url": "https://recordsonvinyl.nl/en/collections/2018/25-40",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -424,22 +456,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/fr/collections/vinyl-10-daagse-2026/rap-hip-hop-r-b-funk",
-     "shop": "recordsonvinyl.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://recordsonvinyl.nl/collections/warehouse-relocation-sale-vh",
-     "shop": "recordsonvinyl.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://recordsonvinyl.nl/en/collections/extra-info-coloured-vinyl",
-     "shop": "recordsonvinyl.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://recordsonvinyl.nl/collections/warehouse-relocation-sale-vh/rap-hip-hop-r-b-funk",
+     "url": "https://recordsonvinyl.nl/collections/black-friday-2025-bf25/rap-hip-hop-r-b-funk",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -469,68 +486,68 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/the-score/9200000097058710",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/Score-180-Vinyl-2lp-Gatefold/dp/B00JQAXRNW",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.amazon.nl/-/en/Score-2lp-Gatefold-Fugees/dp/B00JQAXRNW",
      "shop": "amazon.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/be/nl/b/fugees/8917543",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/the-score-2lp",
-     "shop": "platenzaak.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/p/score/9200000080352600",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.mediamarkt.nl/nl/product/_sony-music-fugees-the-score-2-lp-147251779.html",
-     "shop": "mediamarkt.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/-/en/Score-Fugees/dp/B073M1KD5N",
+     "url": "https://www.amazon.nl/-/en/Fugees-Refugee-Camp-Score/dp/B0000251PD",
      "shop": "amazon.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.getbackmusic.nl/en/products/fugees-the-score-target-exclusive-2lp-coloured-vinyl",
+     "url": "https://www.amazon.nl/volledig-ingelijst-beschikbaar-Werkelijke-originele/dp/B0CY9K4JHX",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/-/en/Hoodie-Fugees-Lauryn-Wyclef-Unisex/dp/B0CM3L9PBY",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.hhv.de/en/records/item/the-fugees-the-score-1375879",
+     "shop": "hhv.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.getbackmusic.nl/en/products/fugees-the-score-lp",
      "shop": "getbackmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.getbackmusic.nl/en/products/fugees-the-score-colored-2lp",
-     "shop": "getbackmusic.nl",
+     "url": "https://vinyl.com/products/fugees-score",
+     "shop": "vinyl.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.muziker.nl/the-fugees-score-reissue-2-lp",
-     "shop": "muziker.nl",
+     "url": "https://getondown.com/products/the-score-2xlp-1",
+     "shop": "getondown.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.flyingnun.co.nz/products/fugees-the-score-orange-vinyl",
-     "shop": "flyingnun.co.nz",
+     "url": "https://vinyl.sonymusic.com/products/fugees-the-score-2lp",
+     "shop": "vinyl.sonymusic.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://todiskadiko.com/shop/all-categories/funksoul/fugees-%E2%80%8E-the-score-orange",
-     "shop": "todiskadiko.com",
+     "url": "https://www.fugees.com",
+     "shop": "fugees.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.reddit.com/r/hiphopheads/comments/liu7sx/discussion_fugees_the_score_25_years_later",
+     "shop": "reddit.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://classicalbumsundays.com/the-story-of-the-fugees-the-score",
+     "shop": "classicalbumsundays.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DUmE9tTCNWt",
+     "shop": "instagram.com",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -539,9 +556,29 @@
      "reason": "geen europrijs op de pagina"
     },
     {
+     "url": "https://earcandymusic.biz/fugees-the-score-2x-lp-vinyl",
+     "shop": "earcandymusic.biz",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://www.turntablelab.com/products/fugees-the-score-180g-vinyl-2lp",
      "shop": "turntablelab.com",
      "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platomania.nl/article/3813/the_score/fugees_refugee_camp",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/vinyl-10-daagse-2026/rap-hip-hop-r-b-funk",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/50-jaar-hip-hop",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen LP van dit album herkend"
     }
    ],
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=124666&ships_from=Netherlands&format=Vinyl"
@@ -550,78 +587,13 @@
    "input": "Frank Ocean - Blonde",
    "artist": "Frank Ocean",
    "title": "Blonde",
-   "offers": [
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "eBay BE",
-     "url": "https://www.m.benl.ebay.be/sch/i.html?_nkw=frank+ocean+vinyl+blonde",
-     "price": 182.86,
-     "shipping": 20.74,
-     "shipping_estimated": false,
-     "total": 203.6,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    }
-   ],
-   "variants": [
-    {
-     "label": "Zwart",
-     "key": "black",
-     "colors": [
-      "#161214"
-     ],
-     "pattern": "solid",
-     "count": 1,
-     "best": {
-      "shop": "eBay BE",
-      "url": "https://www.m.benl.ebay.be/sch/i.html?_nkw=frank+ocean+vinyl+blonde",
-      "total": 203.6,
-      "condition": "new"
-     },
-     "thumb": null
-    }
-   ],
+   "offers": [],
+   "variants": [],
    "cover": "https://i.discogs.com/VurGdqd_vsJCl1tB9JHDfKhu5pQmKbCWSkNYnuHCFZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MzI1/MTQtMTc3MTczMzA2/NS01NjY2LmpwZWc.jpeg",
-   "cheapest": {
-    "variant": {
-     "label": "Zwart",
-     "key": "black",
-     "colors": [
-      "#161214"
-     ],
-     "pattern": "solid"
-    },
-    "thumb": null,
-    "shop": "eBay BE",
-    "url": "https://www.m.benl.ebay.be/sch/i.html?_nkw=frank+ocean+vinyl+blonde",
-    "price": 182.86,
-    "shipping": 20.74,
-    "shipping_estimated": false,
-    "total": 203.6,
-    "condition": "new",
-    "is_sale": false,
-    "original_price": null,
-    "edition": null,
-    "source": "web",
-    "region": "EU",
-    "seen": "2026-11-30"
-   },
-   "checked": "2026-11-30T05:45:25+00:00",
+   "cheapest": null,
+   "checked": "2026-12-07T05:45:36+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:45:25+00:00",
+   "web_checked": "2026-12-07T05:45:36+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -668,8 +640,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Yung-Lean-Stranger/dp/B075TXWQRK",
-     "shop": "amazon.nl",
+     "url": "https://www.bol.com/nl/nl/b/frank-ocean/4759559",
+     "shop": "bol.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.bol.com/nl/nl/p/frank-ocean-poster-blonde-album-cover-poster-frank-ocean-lp-a3-frank-ocean-merch-muziek/9300000079844284",
+     "shop": "bol.com",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -683,43 +660,38 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-ZW/records/item/frank-ocean-blonde-by-yousef-srour-1290412",
-     "shop": "hhv.de",
+     "url": "https://www.amazon.nl/-/en/Bkioqoh-Set-Ocean-Channel-Posters-Aesthetics/dp/B0BSD1M87V",
+     "shop": "amazon.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/minnie-riperton-come-to-my-garden-by-brittnay-l-proctor-962994",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-AE/records/charts/hhv-mag-artist-partner-vinyl-charts-of-2016/gavin-boyd",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-DO/records/charts/hhv-mag-artist-partner-vinyl-charts-of-2016/negroman",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/charts/hhv-mag-artist-partner-vinyl-charts-of-2016/T6499",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-GR/records/item/galya-bisengalieva-aralkum-756415",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.jpc.de/s/deep+pockets",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/11946526",
      "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/sandy-alex-g-rocket-523906",
-     "shop": "hhv.de",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542",
+     "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542?showcookieconsent=true",
+     "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542?lang=en",
+     "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542?lang=en",
+     "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://media1.jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542?lang=en",
+     "shop": "media1.jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -728,13 +700,8 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://blonded.co/products/blonde",
-     "shop": "blonded.co",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.pinterest.com/ideas/frank-ocean-blonde-cover-4k/906470244004",
-     "shop": "pinterest.com",
+     "url": "https://www.facebook.com/Pitchfork/videos/its-been-10-years-since-frank-ocean-released-blonde-and-if-it-ends-up-being-his/1067426595781410",
+     "shop": "facebook.com",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -743,18 +710,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.instagram.com/p/DfVI-FEPlA3",
+     "url": "https://www.instagram.com/reel/DE2vvcwOHMK",
      "shop": "instagram.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.reddit.com/r/VinylReleases/comments/1se6tjj/frank_ocean_blonde_channel_orange",
-     "shop": "reddit.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platomania.nl/hiphop",
-     "shop": "platomania.nl",
+     "url": "https://www.mijnplatenzaak.nl/product/bebe-rexha-dirty-blonde",
+     "shop": "mijnplatenzaak.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
@@ -763,23 +725,13 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/sophie-passmann-sophie-passmann-uber-frank-ocean-1394665",
-     "shop": "hhv.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/s/frank+ocean",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/du-blonde-sniff-more-gritty/hnum/12146542",
      "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.hhv.de/en-FR/records/item/led-zeppelin-led-zeppelin-iv-by-erik-davis-1378979",
-     "shop": "hhv.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.hhv.de/en-ES/records/item/the-replacements-let-it-be-by-colin-meloy-1379017",
-     "shop": "hhv.de",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/frank-black-black-francis-honeycomb/hnum/10443744",
+     "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     }
    ],
@@ -800,6 +752,30 @@
       "pattern": "solid"
      },
      "thumb": null,
+     "shop": "MediaMarkt",
+     "url": "https://www.mediamarkt.nl/nl/product/_warner-music-the-smiths-hatful-of-hollow-lp-147252771.html",
+     "price": 26.4,
+     "shipping": 0.0,
+     "shipping_estimated": false,
+     "total": 26.4,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "LP",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
      "shop": "North End Haarlem",
      "url": "https://www.northendhaarlem.nl/a-23985541/aanbiedingen/the-smiths-hatful-of-hollow-lp",
      "price": 22.99,
@@ -809,10 +785,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 27.99,
-     "edition": "1xLP Gatefold",
+     "edition": "1xLP in Gatefold Hoes",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -833,10 +809,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 25.99,
-     "edition": "LP, Comp, RE, 180",
+     "edition": "RE, 180",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -849,7 +825,7 @@
      },
      "thumb": null,
      "shop": "Amazon.nl",
-     "url": "https://www.amazon.nl/-/en/Hatful-Hollow-Vinyl-Smiths/dp/B007FGPZTS",
+     "url": "https://amazon.nl/-/en/Hatful-Hollow-Vinyl-Smiths/dp/B007FGPZTS",
      "price": 24.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -857,10 +833,10 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Import",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -872,19 +848,43 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Venlo",
-     "url": "https://www.sounds-venlo.nl/4726471-smiths-the-world-wont-listen",
-     "price": 26.99,
+     "shop": "Amazon.nl",
+     "url": "https://www.amazon.nl/Smiths-Hatful-Hollow/dp/B007F5S1CM",
+     "price": 24.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 31.94,
+     "total": 29.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Import",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Amazon.nl",
+     "url": "https://www.amazon.nl/Hatful-Hollow-Vinyl-Smiths/dp/B007FGPZTS",
+     "price": 24.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "LP",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -897,7 +897,7 @@
      },
      "thumb": null,
      "shop": "Platenzaak.nl",
-     "url": "https://www.platenzaak.nl/en/collections/the-smiths",
+     "url": "https://www.platenzaak.nl/en/products/hatful-of-hollow-lp",
      "price": 27.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -908,31 +908,7 @@
      "edition": "LP",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Muziker",
-     "url": "https://www.muziker.be/the-smiths-hatful-of-hollow-vinyl-lp",
-     "price": 27.2,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 39.7,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -943,11 +919,11 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 6,
+     "count": 7,
      "best": {
-      "shop": "North End Haarlem",
-      "url": "https://www.northendhaarlem.nl/a-23985541/aanbiedingen/the-smiths-hatful-of-hollow-lp",
-      "total": 27.94,
+      "shop": "MediaMarkt",
+      "url": "https://www.mediamarkt.nl/nl/product/_warner-music-the-smiths-hatful-of-hollow-lp-147252771.html",
+      "total": 26.4,
       "condition": "new"
      },
      "thumb": null
@@ -964,23 +940,23 @@
      "pattern": "solid"
     },
     "thumb": null,
-    "shop": "North End Haarlem",
-    "url": "https://www.northendhaarlem.nl/a-23985541/aanbiedingen/the-smiths-hatful-of-hollow-lp",
-    "price": 22.99,
-    "shipping": 4.95,
-    "shipping_estimated": true,
-    "total": 27.94,
+    "shop": "MediaMarkt",
+    "url": "https://www.mediamarkt.nl/nl/product/_warner-music-the-smiths-hatful-of-hollow-lp-147252771.html",
+    "price": 26.4,
+    "shipping": 0.0,
+    "shipping_estimated": false,
+    "total": 26.4,
     "condition": "new",
-    "is_sale": true,
-    "original_price": 27.99,
-    "edition": "1xLP Gatefold",
+    "is_sale": false,
+    "original_price": null,
+    "edition": "LP",
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:46:14+00:00",
+   "checked": "2026-12-07T05:46:17+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:46:14+00:00",
+   "web_checked": "2026-12-07T05:46:17+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1006,6 +982,11 @@
      "date": "2026-11-30",
      "total": 27.94,
      "shop": "North End Haarlem"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 26.4,
+     "shop": "MediaMarkt"
     }
    ],
    "lowest_ever": 24.94,
@@ -1028,9 +1009,9 @@
       "#EFE6D6"
      ],
      "pattern": "solid",
-     "thumb": "https://i.discogs.com/NRRZ0i1U0Ax5gtCiWgCMTJKYxGDhD9tciRnKh8-nkPM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NDgw/NTUtMTYwODQ1Njk4/NC05MTc2LmpwZWc.jpeg",
+     "thumb": "https://i.discogs.com/v-oFka4iuOCXsRb2ZwbNcddPZpJfyvLU__k-Gj3czIE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/NTYtMTQ2Njc5ODE5/Ny02ODUwLmpwZWc.jpeg",
      "year": "1984",
-     "country": "Germany"
+     "country": "UK"
     }
    ],
    "label": "Rhino Records",
@@ -1040,8 +1021,8 @@
    "discogs_url": "https://www.discogs.com/master/20048",
    "search_log": [
     {
-     "url": "https://www.velvetmusic.nl/en/products/smiths-hatful-of-hollow-lp",
-     "shop": "velvetmusic.nl",
+     "url": "https://www.platomania.nl/article/2112780/hatful_of_hollow/smiths",
+     "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -1050,12 +1031,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/products/the-smiths-hatful-of-hollow-cd",
-     "shop": "velvetmusic.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platomania.nl/article/2112780/hatful_of_hollow/smiths",
+     "url": "https://www.platomania.nl/article/15121572/hatful_of_hollow/smiths",
      "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -1070,7 +1046,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/en/products/iron-maiden-somewhere-in-time-lp-album-re-rm-3",
+     "url": "https://vinyleers.com/en/products/baxter-dury-happy-soup-lp-re",
      "shop": "vinyleers.com",
      "reason": "geen europrijs op de pagina"
     },
@@ -1080,7 +1056,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/en/products/kate-bush-lionheart-lp-album-re-rm-181",
+     "url": "https://vinyleers.com/en/products/prince-controversy-lp-album-re-rp-181",
      "shop": "vinyleers.com",
      "reason": "geen europrijs op de pagina"
     },
@@ -1095,7 +1071,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/en/products/korn-korn-iii-remember-who-you-are-lp-album-re",
+     "url": "https://vinyleers.com/en/products/mac-miller-the-divine-feminine-2xlp-bab-lp-s-sided-fru-album-re-10t",
      "shop": "vinyleers.com",
      "reason": "geen europrijs op de pagina"
     },
@@ -1110,43 +1086,8 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/en/products/deftones-koi-no-yokan-lp-album-183",
-     "shop": "vinyleers.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/Hatful-Hollow-Vinyl-Smiths/dp/B007FGPZTS",
+     "url": "https://www.amazon.nl/Hatful-Hollow-Smiths/dp/B0DK8674K8",
      "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/p/hatful-of-hollow/1000004012158051",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/-/en/Smiths-Vinyl/dp/B007FGPZ98",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/-/en/Smiths-Hatful-Hollow/dp/B007F5S1CM",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/hatful-of-hollow-lp",
-     "shop": "platenzaak.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.mediamarkt.nl/nl/product/_warner-music-the-smiths-hatful-of-hollow-lp-147252771.html",
-     "shop": "mediamarkt.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.getbackmusic.nl/en/products/the-smiths-hatful-of-hollow",
-     "shop": "getbackmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -1155,14 +1096,34 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/4726469-smiths-the-sound-of-the-smiths",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/Smiths-Hatful-Of-Hollow-remastered-180g/hnum/2355414",
+     "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/15121572/hatful_of_hollow/smiths",
-     "shop": "platomania.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.getbackmusic.nl/en/products/the-smiths-hatful-of-hollow",
+     "shop": "getbackmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://albumism.com/features/the-smiths-hatful-of-hollow-album-anniversary",
+     "shop": "albumism.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.reddit.com/r/thesmiths/comments/1clx2uy/i_know_its_not_technically_an_album_but_hatful_of",
+     "shop": "reddit.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amoeba.com/hatful-of-hollow-remastered-180-gram-vinyl-lp-the-smiths/albums/2793050",
+     "shop": "amoeba.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.ccmusic.com/hatful-of-hollow-180-gram/825646658824",
+     "shop": "ccmusic.com",
+     "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.sounds-venlo.nl/4726476-smiths-louder-than-bombs",
@@ -1170,17 +1131,37 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.platomania.nl/article/2112779/rank/smiths",
+     "url": "https://www.platomania.nl/article/15121575/louder_than_bombs/smiths",
      "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Smiths-Louder-Than-Bombs/dp/B007F5S1F4",
+     "url": "https://www.velvetmusic.nl/en/products/the-smiths-hatful-of-hollow-cd",
+     "shop": "velvetmusic.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.amazon.nl/-/en/Hatful-Hollow-Vinyl-Smiths/dp/B007FGPZTS",
      "shop": "amazon.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Queen-Dead-Smiths/dp/B002C39TU0",
+     "url": "https://www.amazon.nl/-/en/Smiths-Hatful-Hollow/dp/B007F5S1CM",
+     "shop": "amazon.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/collections/the-smiths/products/the-queen-is-dead-lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/products/the-queen-is-dead-lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.amazon.nl/Louder-Than-Bombs-Vinyl-Smiths/dp/B007FGPYTE",
      "shop": "amazon.nl",
      "reason": "geen LP van dit album herkend"
     },
@@ -1218,30 +1199,6 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/dr-dre-2001-reissue/hnum/9382252",
-     "price": 32.99,
-     "shipping": 0.0,
-     "shipping_estimated": false,
-     "total": 32.99,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Reissue",
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
      "shop": "North End Haarlem",
      "url": "https://www.northendhaarlem.nl/a-58103107/aanbiedingen/dr-dre-2001-2lp",
      "price": 31.99,
@@ -1251,10 +1208,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 46.99,
-     "edition": "180gr. 2-LP",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1275,10 +1232,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 46.99,
-     "edition": "2LP",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1290,115 +1247,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "HHV",
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-5528",
-     "price": 26.99,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/dr-dre-2001-reissue/hnum/9382252",
+     "price": 32.99,
      "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 39.49,
+     "total": 45.49,
      "condition": "new",
-     "is_sale": false,
-     "original_price": null,
+     "is_sale": true,
+     "original_price": 39.99,
      "edition": "Reissue",
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/article/6925542/2001/dr_dre",
-     "price": 44.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 49.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "2019 Vinyl Edition",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Velvet Music",
-     "url": "https://www.velvetmusic.nl/collections/vendors?q=Dr.+Dre",
-     "price": 44.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 49.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Top Notch Shop",
-     "url": "https://www.topnotch-shop.nl/products/2001-2lp",
-     "price": 44.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 49.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Standard Edition",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "HHV",
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-768502",
-     "price": 37.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 50.49,
-     "condition": "used",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1419,10 +1280,82 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "2 LPs",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/50-jaar-hip-hop",
+     "price": 55.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 60.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/urban-music",
+     "price": 55.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 60.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/all/rap-hip-hop-r-b-funk",
+     "price": 55.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 60.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1443,10 +1376,34 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "2 LPs",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "North End Haarlem",
+     "url": "https://www.northendhaarlem.nl/c-4247973/high-quality-vinyl",
+     "price": 159.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 164.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "One-Step Numbered Limited Edition",
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -1457,11 +1414,11 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 10,
+     "count": 9,
      "best": {
-      "shop": "JPC",
-      "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/dr-dre-2001-reissue/hnum/9382252",
-      "total": 32.99,
+      "shop": "North End Haarlem",
+      "url": "https://www.northendhaarlem.nl/a-58103107/aanbiedingen/dr-dre-2001-2lp",
+      "total": 36.94,
       "condition": "new"
      },
      "thumb": null
@@ -1478,23 +1435,23 @@
      "pattern": "solid"
     },
     "thumb": null,
-    "shop": "JPC",
-    "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/dr-dre-2001-reissue/hnum/9382252",
-    "price": 32.99,
-    "shipping": 0.0,
-    "shipping_estimated": false,
-    "total": 32.99,
+    "shop": "North End Haarlem",
+    "url": "https://www.northendhaarlem.nl/a-58103107/aanbiedingen/dr-dre-2001-2lp",
+    "price": 31.99,
+    "shipping": 4.95,
+    "shipping_estimated": true,
+    "total": 36.94,
     "condition": "new",
-    "is_sale": false,
-    "original_price": null,
-    "edition": "Reissue",
+    "is_sale": true,
+    "original_price": 46.99,
+    "edition": null,
     "source": "web",
-    "region": "EU",
-    "seen": "2026-11-30"
+    "region": "NL",
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:47:14+00:00",
+   "checked": "2026-12-07T05:47:00+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:47:14+00:00",
+   "web_checked": "2026-12-07T05:47:00+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1520,6 +1477,11 @@
      "date": "2026-11-30",
      "total": 32.99,
      "shop": "JPC"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 36.94,
+     "shop": "North End Haarlem"
     }
    ],
    "lowest_ever": 30.79,
@@ -1531,9 +1493,9 @@
       "#161214"
      ],
      "pattern": "solid",
-     "thumb": "https://i.discogs.com/63FjB-KmvhULXZwoWEr-TCO-q--Kn8-3liQrCdM2Ilo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQ4/MTE2LTE3OTA1MTY0/MTYtOTQ4My5qcGVn.jpeg",
+     "thumb": "https://i.discogs.com/GgXtRNDvAx1JviyAZzHcPi5wj2o_MyFvMsOU87KHWwk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjMx/NDk2LTE3Njk1MTkz/MDUtNzAwOS5qcGVn.jpeg",
      "year": "2026",
-     "country": "Europe"
+     "country": "US"
     },
     {
      "label": "Picture disc",
@@ -1550,8 +1512,8 @@
    ],
    "label": "Aftermath Entertainment",
    "barcodes": [
-    "602478599705",
-    "881061350712",
+    "602478821929",
+    "602475107323",
     "602476599705"
    ],
    "discogs_url": "https://www.discogs.com/master/33886",
@@ -1567,12 +1529,27 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/17165400/2001_instrumentals_25th_anniversary/dr_dre",
-     "shop": "platomania.nl",
+     "url": "https://www.velvetmusic.nl/collections/vendors?q=Dr.+Dre",
+     "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/fr/collections/hip-hop/products/dr-dre-2001-instrumental-lp",
+     "url": "https://www.velvetmusic.nl/collections/hip-hop?page=15",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/products/dr-dre-2001-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/en/products/dr-dre-2001-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/collections/hip-hop?page=87",
      "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -1582,8 +1559,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/46972/2001/dr_dre",
-     "shop": "platomania.nl",
+     "url": "https://www.velvetmusic.nl/fr/collections/hip-hop/products/dr-dre-2001-instrumental-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/alles-nieuwe-elpees/products/dr-dre-2001-2-lps",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -1597,18 +1579,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/en/collections/extra-info-re-release/vinyl-lp",
-     "shop": "recordsonvinyl.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://vinyleers.com/en/products/dr-dre-2001-2xlp-album-re-unc-1",
      "shop": "vinyleers.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.rushhour.nl/record-week",
-     "shop": "rushhour.nl",
+     "url": "https://recordsonvinyl.nl/en/collections/extra-info-re-release/vinyl-lp",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -1617,13 +1594,53 @@
      "reason": "geen europrijs op de pagina"
     },
     {
+     "url": "https://clone.nl/item38645.html",
+     "shop": "clone.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/products/2001-2lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.bol.com/nl/nl/p/dr-dre-2001/9200000112598344",
+     "shop": "bol.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://www.platenzaak.nl/en/products/2001-instrumentals-25th-anniversary-relish-2lp",
      "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.amazon.nl/dr-dre-vinyl/s?k=dr+dre+vinyl",
+     "url": "https://www.bol.com/nl/nl/p/dr-dre-2001/9200000113373424",
+     "shop": "bol.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/collections/coloured-vinyl/products/2001-instrumentals-25th-anniversary-relish-2lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/-/en/2001-Dr-Dre/dp/B07SQTP8T8",
      "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/products/2001-store-exclusive-explosion-amber-2lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.mediamarkt.nl/nl/product/_universal-music-dr-dre-2001-2-lp-reissue-144614408.html",
+     "shop": "mediamarkt.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/products/2001-cd?_pos=1&_sid=c35443abd&_ss=r&_fid=a39241632",
+     "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -1632,78 +1649,23 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-explicit-vinyl-edition-687573",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-SS/records/item/dr-dre-2001-1476963",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-AW/records/item/dr-dre-2001-1264744",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-instrumentals-only-1474511",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-AE/records/item/dr-dre-2001-1429736",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.hhv.de/en-BE/records/item/dr-dre-2001-1337307",
      "shop": "hhv.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-634127",
-     "shop": "hhv.de",
+     "url": "https://www.muziker.nl/dr-dre-2001-instrumentals-only-2-lp",
+     "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-US/records/item/dr-dre-2001-1263771",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/item/dr-dre-2001-instrumentals-7051",
-     "shop": "hhv.de",
+     "url": "https://www.muziker.nl/dr-dre-2001-2-lp",
+     "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.getbackmusic.nl/en/products/dr-dre-2001-lp",
      "shop": "getbackmusic.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://interscope.com/products/dr-dre-2001-vinyl-2lp",
-     "shop": "interscope.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.reddit.com/r/vinyl/comments/1rvtrvd/dr_dre_2001_instrumentals_25th_year_anniversary",
-     "shop": "reddit.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.pinterest.ca/ideas/dr-dre-2001-wallpaper/910239864794",
-     "shop": "pinterest.ca",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.pinterest.ca/ideas/dr-dre-2000/926232549939",
-     "shop": "pinterest.ca",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amoeba.com/2001-lp-dr-dre/albums/4154023",
-     "shop": "amoeba.com",
      "reason": "geen europrijs op de pagina"
     }
    ],
@@ -1747,7 +1709,7 @@
      "edition": "Standard Edition",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1760,18 +1722,18 @@
      },
      "thumb": null,
      "shop": "Top Notch Shop",
-     "url": "https://www.topnotch-shop.nl/collections/willem",
-     "price": 14.99,
+     "url": "https://www.topnotch-shop.nl/en/products/man-in-nood-lp",
+     "price": 32.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 19.94,
+     "total": 37.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Standard Edition",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1796,7 +1758,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1820,7 +1782,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1844,7 +1806,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1856,55 +1818,7 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/4709801-dijk-brussel",
-     "price": 34.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 39.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Red Vinyl",
-      "key": "solid:#B3262E",
-      "colors": [
-       "#B3262E"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/4889174-kensington-first-rodeo-expanded-edition-black-vinyl-",
-     "price": 34.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 39.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Red Vinyl",
-      "key": "solid:#B3262E",
-      "colors": [
-       "#B3262E"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
+     "shop": "Sounds Venlo",
      "url": "https://www.sounds-venlo.nl/4811777-meat-puppets-too-high-to-die",
      "price": 34.99,
      "shipping": 4.95,
@@ -1916,7 +1830,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1940,7 +1854,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -1964,31 +1878,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/collections/hip-hop-re-issues-opnieuw-op-vinyl/vinyl-lp",
-     "price": 40.95,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 45.9,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -1999,7 +1889,7 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 5,
+     "count": 4,
      "best": {
       "shop": "Top Notch Shop",
       "url": "https://www.topnotch-shop.nl/products/man-in-nood-lp",
@@ -2032,10 +1922,10 @@
       "#B3262E"
      ],
      "pattern": "solid",
-     "count": 5,
+     "count": 3,
      "best": {
-      "shop": "Sounds Recordstore Venlo",
-      "url": "https://www.sounds-venlo.nl/4709801-dijk-brussel",
+      "shop": "Sounds Venlo",
+      "url": "https://www.sounds-venlo.nl/4811777-meat-puppets-too-high-to-die",
       "total": 39.94,
       "condition": "new"
      },
@@ -2084,11 +1974,11 @@
     "edition": "Standard Edition",
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:47:48+00:00",
+   "checked": "2026-12-07T05:47:40+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:47:48+00:00",
+   "web_checked": "2026-12-07T05:47:40+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -2124,12 +2014,27 @@
      "date": "2026-11-30",
      "total": 19.94,
      "shop": "Top Notch Shop"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 19.94,
+     "shop": "Top Notch Shop"
     }
    ],
    "lowest_ever": 19.94,
    "search_log": [
     {
+     "url": "https://www.platomania.nl/article/14948193/man_in_nood_red_vinyl/willem",
+     "shop": "platomania.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://www.platomania.nl/article/6645114/man_in_nood_black_vinyl/willem",
+     "shop": "platomania.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platomania.nl/artiest/willem",
      "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -2144,23 +2049,18 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/de/collections/verkrijgbaar-vanaf-2024/products/willem-spuug-van-god-lp-1",
-     "shop": "recordsonvinyl.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://recordsonvinyl.nl/en/products/willem-spuug-van-god-lp-1",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/man-in-nood/9200000105098287",
-     "shop": "bol.com",
+     "url": "https://recordsonvinyl.nl/de/collections/verkrijgbaar-vanaf-2024/products/willem-spuug-van-god-lp-1",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/sweet-beginnings/9200000057869555",
-     "shop": "bol.com",
+     "url": "https://www.platenzaak.nl/products/man-in-nood-transparent-red-lp",
+     "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -2184,22 +2084,22 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.muziker.co.uk/willem-de-bruin-man-in-nood-lp",
-     "shop": "muziker.co.uk",
+     "url": "https://www.muziker.be/willem-de-bruin-man-in-nood-reissue-lp?current_country_code=be",
+     "shop": "muziker.be",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platenzaak.nl/collections/hip-hop?page=9",
-     "shop": "platenzaak.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.vinyl-digital.com/en/Genres/Hip-Hop-Rap/Man-In-Nood-Clear-Vinyl-Only-Vinyl.html",
+     "shop": "vinyl-digital.com",
+     "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.topnotch-shop.nl/en/collections/vinyl",
-     "shop": "topnotch-shop.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.muziker.al/willem-de-bruin-man-in-nood-lp",
+     "shop": "muziker.al",
+     "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.topnotch-shop.nl/collections/top-notch",
+     "url": "https://www.topnotch-shop.nl/collections/black-friday-deals",
      "shop": "topnotch-shop.nl",
      "reason": "geen LP van dit album herkend"
     },
@@ -2209,9 +2109,9 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.topnotch-shop.nl/en",
-     "shop": "Top Notch Shop",
-     "reason": "uitverkocht"
+     "url": "https://www.groovespin.com/album/willem-man-in-nood-35400853",
+     "shop": "groovespin.com",
+     "reason": "geen LP van dit album herkend"
     }
    ],
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=1500247&ships_from=Netherlands&format=Vinyl",
@@ -2240,31 +2140,7 @@
      },
      "thumb": null,
      "shop": "Platomania",
-     "url": "https://www.platomania.nl/de-nieuwe-keuken",
-     "price": 16.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 21.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/4701891-fresku-nooit-meer-terug",
+     "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
      "price": 29.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -2275,7 +2151,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -2296,10 +2172,10 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Gelimiteerd wit vinyl",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -2311,8 +2187,8 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/4835060-sef-lieve-monsters--neon-green-vinyl-",
+     "shop": "Platomania",
+     "url": "https://www.platomania.nl/top-notch",
      "price": 29.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -2323,7 +2199,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -2335,187 +2211,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/4701892-fresku-mocromaniac-juice",
-     "price": 29.99,
+     "shop": "cdenlp.eu",
+     "url": "https://www.cdenlp.eu/a-92750729/r-b-soul-dance-rap/fresku-mocromaniac-juice-lp-reissue-coloured-vinyl",
+     "price": 33.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 34.94,
+     "total": 38.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Reissue",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Kroese Online",
-     "url": "https://www.kroese-online.nl/artiest/1414702/Fresku?sort=formaat&artist=2088152&start=0",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Kroese Online",
-     "url": "https://www.kroese-online.nl/artiest/1414702/Fresku?sort=titel",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "White Coloured",
-      "key": "solid:#EFE6D6",
-      "colors": [
-       "#EFE6D6"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Muziker",
-     "url": "https://www.muziker.nl/vinyl-lps-hip-hop-rap?page=59",
-     "price": 31.64,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 36.59,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/en/products/fresku-mocromaniac-juice-lp",
-     "price": 37.95,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 42.9,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/collections/stockatsupplier-true/25-40?page=272",
-     "price": 37.95,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 42.9,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "HHV",
-     "url": "https://www.hhv.de/de-AT/records/artists/fresku-mocromaniac-302054",
-     "price": 34.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 47.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Vinyleers",
-     "url": "https://vinyleers.com/en/collections/actie-valentijn-collectie?page=362",
-     "price": 123.49,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 128.44,
-     "condition": "used",
-     "is_sale": true,
-     "original_price": 129.99,
-     "edition": "Album",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -2526,11 +2234,11 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 10,
+     "count": 3,
      "best": {
       "shop": "Platomania",
-      "url": "https://www.platomania.nl/de-nieuwe-keuken",
-      "total": 21.94,
+      "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
+      "total": 34.94,
       "condition": "new"
      },
      "thumb": null
@@ -2542,7 +2250,7 @@
       "#EFE6D6"
      ],
      "pattern": "solid",
-     "count": 2,
+     "count": 1,
      "best": {
       "shop": "Platomania",
       "url": "https://www.platomania.nl/article/14889210/juice/fresku_mocromaniac",
@@ -2579,27 +2287,27 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/14848079/genocide_juice_vinyl_me_please_edition/coup_the",
-     "shop": "platomania.nl",
+     "url": "https://www.sounds-venlo.nl/4701892-fresku-mocromaniac-juice",
+     "shop": "sounds-venlo.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/15165040/the_party_never_ends_black_vinyl/juice_wrld",
-     "shop": "platomania.nl",
+     "url": "https://recordsonvinyl.nl/en/products/fresku-mocromaniac-juice-lp",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/16336337/bobby_digital_presents_the_juice_c/rza_juice_crew",
-     "shop": "platomania.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/products/juice-white-lp",
-     "shop": "platenzaak.nl",
+     "url": "https://www.mijnplatenzaak.nl/product/sabrina-carpenter-mans-best-friend-3",
+     "shop": "mijnplatenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.platenzaak.nl/en/products/juice-white-lp",
+     "shop": "platenzaak.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/products/juice-white-lp",
      "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -2609,43 +2317,43 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-AF/records/artists/fresku-mocromaniac-302054",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.muziker.nl/fresku-juice-white-coloured-lp",
      "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-AE/records/catalog/top-notch-hhv-records-D2L15567N2",
-     "shop": "hhv.de",
+     "url": "https://www.muziker.nl/juice-wrld-goodbye-good-riddance-vinyl-lp",
+     "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://imusic.co/music/0602475004806/fresku-mocromaniac-2024-juice-lp",
-     "shop": "imusic.co",
+     "url": "https://www.grooves-inc.com/fresku-mocromaniac-juice-top-notch-vinyl-maxi-pZZa1-2101261025.html",
+     "shop": "grooves-inc.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
+     "url": "https://www.platomania.nl/article/15165040/the_party_never_ends_black_vinyl/juice_wrld",
      "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.platomania.nl/top-notch",
+     "url": "https://www.platomania.nl/article/14848079/genocide_juice_vinyl_me_please_edition/coup_the",
      "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://recordsonvinyl.nl/collections/availability-available/extra-info-coloured-vinyl?page=344",
-     "shop": "recordsonvinyl.nl",
+     "url": "https://www.platomania.nl/article/15306205/the_party_never_ends_sky_vinylexclusive/juice_wrld",
+     "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://vinyleers.com/en/products/wilsum-wilsum-lp-album-gat-1?pr_prod_strat=e5_desc&pr_rec_id=86a27d708&pr_rec_pid=15827210273117&pr_ref_pid=15989676081501&pr_seq=uniform",
-     "shop": "vinyleers.com",
+     "url": "https://www.platomania.nl/de-nieuwe-keuken",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/16336337/bobby_digital_presents_the_juice_c/rza_juice_crew",
+     "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
@@ -2654,17 +2362,27 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.platenzaak.nl/collections/fresku",
-     "shop": "platenzaak.nl",
+     "url": "https://www.mediamarkt.nl/nl/product/_mocromaniac-fresku-juice-172439932.html",
+     "shop": "mediamarkt.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.muziker.nl/juice-wrld-goodbye-good-riddance-vinyl-lp",
-     "shop": "muziker.nl",
+     "url": "https://www.topnotch-shop.nl/products/standard-vinyl",
+     "shop": "topnotch-shop.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
      "url": "https://jpc.de/jpcng/poprock/detail/-/art/juice-wrld-the-party-never-ends/hnum/12149733",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/juice-wrld-the-party-never-ends/hnum/12149733",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/juice-wrld-goodbye-good-riddance/hnum/8817827",
      "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     },
@@ -2674,24 +2392,14 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.marktplaats.nl/l/cd-s-en-dvd-s/vinyl-hiphop-en-rap/q/fresku",
-     "shop": "marktplaats.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://vinylscout.nl/lp/fresku-maskerade",
-     "shop": "vinylscout.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.topnotch-shop.nl/products/juice-white-lp",
+     "shop": "Top Notch Shop",
+     "reason": "uitverkocht"
     },
     {
      "url": "https://www.groovespin.com/album/fresku-mocromaniac-juice-1158238",
      "shop": "groovespin.com",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.topnotch-shop.nl/products/juice-white-lp",
-     "shop": "Top Notch Shop",
-     "reason": "uitverkocht"
+     "reason": "niet uit de EU of herkomst onbekend"
     }
    ],
    "cheapest": {
@@ -2705,22 +2413,22 @@
     },
     "thumb": null,
     "shop": "Platomania",
-    "url": "https://www.platomania.nl/de-nieuwe-keuken",
-    "price": 16.99,
+    "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
+    "price": 29.99,
     "shipping": 4.95,
     "shipping_estimated": true,
-    "total": 21.94,
+    "total": 34.94,
     "condition": "new",
     "is_sale": false,
     "original_price": null,
     "edition": null,
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:48:39+00:00",
+   "checked": "2026-12-07T05:48:25+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:48:39+00:00",
+   "web_checked": "2026-12-07T05:48:25+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -2751,6 +2459,11 @@
      "date": "2026-11-30",
      "total": 21.94,
      "shop": "Platomania"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 34.94,
+     "shop": "Platomania"
     }
    ],
    "lowest_ever": 21.94,
@@ -2774,31 +2487,7 @@
    "offers": [
     {
      "variant": {
-      "label": "White Vinyl",
-      "key": "solid:#EFE6D6",
-      "colors": [
-       "#EFE6D6"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Venlo",
-     "url": "https://www.sounds-venlo.nl/0614141000036-4618004",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "White Vinyl",
+      "label": "White vinyl",
       "key": "solid:#EFE6D6",
       "colors": [
        "#EFE6D6"
@@ -2807,7 +2496,7 @@
      },
      "thumb": null,
      "shop": "Platomania",
-     "url": "https://www.platomania.nl/mula-b",
+     "url": "https://www.platomania.nl/article/14073774/narcopop_white_vinyl/mula_b",
      "price": 29.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -2815,34 +2504,10 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "White Vinyl",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "White Vinyl",
-      "key": "solid:#EFE6D6",
-      "colors": [
-       "#EFE6D6"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/article/14073775/narcopop/mula_b",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -2866,31 +2531,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "WHITE VINYL",
-      "key": "solid:#EFE6D6",
-      "colors": [
-       "#EFE6D6"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
-     "price": 39.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 44.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -2911,16 +2552,16 @@
      "thumb": null
     },
     {
-     "label": "White Vinyl",
+     "label": "White vinyl",
      "key": "solid:#EFE6D6",
      "colors": [
       "#EFE6D6"
      ],
      "pattern": "solid",
-     "count": 4,
+     "count": 1,
      "best": {
-      "shop": "Sounds Venlo",
-      "url": "https://www.sounds-venlo.nl/0614141000036-4618004",
+      "shop": "Platomania",
+      "url": "https://www.platomania.nl/article/14073774/narcopop_white_vinyl/mula_b",
       "total": 34.94,
       "condition": "new"
      },
@@ -2948,6 +2589,11 @@
    "discogs_url": "https://www.discogs.com/master/3404194",
    "search_log": [
     {
+     "url": "https://www.sounds-venlo.nl/0614141000036-4618004",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://www.platomania.nl/vinyl-nieuw-binnen-week-6-2024",
      "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
@@ -2958,13 +2604,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://concerto.nl/product/mula-b-narcopop",
-     "shop": "concerto.nl",
+     "url": "https://recordsonvinyl.nl/en/products/mula-b-narco-pop-lp",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/mula-b-narcopop/9300000190677040",
-     "shop": "bol.com",
+     "url": "https://recordsonvinyl.nl/collections/preorder-september-2024/rap-hip-hop-r-b-funk",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -2973,34 +2619,59 @@
      "reason": "geen europrijs op de pagina"
     },
     {
+     "url": "https://www.platomania.nl/article/14073775/narcopop/mula_b",
+     "shop": "platomania.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.sounds-venlo.nl/8720589667365-4618003",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://imusic.com/music/8720589667358/mula-b-2024-narco-pop-lp",
      "shop": "imusic.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/nederlandstalig-vinyl",
+     "url": "https://www.fr.fnac.ch/a20932209/Mula-B-Narco-Pop-Vinyle-album",
+     "shop": "fr.fnac.ch",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platomania.nl/mula-b",
      "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.platomania.nl/article/14073774/narcopop_white_vinyl/mula_b",
+     "url": "https://www.platomania.nl/nieuw-vinyl-nederlandstalige-hiphop?page=2",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/soul-hiphop?lang=en&page=3",
      "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
      "url": "https://www.groovespin.com/album/mula-b-narcopop-3404194",
-     "shop": "Groovespin",
-     "reason": "uitverkocht"
+     "shop": "groovespin.com",
+     "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://3345.nl/products/mula-b-narco-pop-lp",
-     "shop": "3345",
+     "url": "https://3345.nl/nl/products/mula-b-narco-pop-lp",
+     "shop": "3345.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.groovespin.com/album/mula-b-narcopop-3404194/?releaseId=1113494",
+     "shop": "Groovespin",
      "reason": "uitverkocht"
     }
    ],
    "cheapest": {
     "variant": {
-     "label": "White Vinyl",
+     "label": "White vinyl",
      "key": "solid:#EFE6D6",
      "colors": [
       "#EFE6D6"
@@ -3008,8 +2679,8 @@
      "pattern": "solid"
     },
     "thumb": null,
-    "shop": "Sounds Venlo",
-    "url": "https://www.sounds-venlo.nl/0614141000036-4618004",
+    "shop": "Platomania",
+    "url": "https://www.platomania.nl/article/14073774/narcopop_white_vinyl/mula_b",
     "price": 29.99,
     "shipping": 4.95,
     "shipping_estimated": true,
@@ -3017,14 +2688,14 @@
     "condition": "new",
     "is_sale": false,
     "original_price": null,
-    "edition": null,
+    "edition": "White Vinyl",
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:49:12+00:00",
+   "checked": "2026-12-07T05:48:53+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:49:12+00:00",
+   "web_checked": "2026-12-07T05:48:53+00:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -3055,6 +2726,11 @@
      "date": "2026-11-30",
      "total": 34.94,
      "shop": "Sounds Venlo"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 34.94,
+     "shop": "Platomania"
     }
    ],
    "lowest_ever": 22.94,
@@ -3092,10 +2768,10 @@
      "condition": "new",
      "is_sale": true,
      "original_price": 24.95,
-     "edition": "LP+CD",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -3107,19 +2783,43 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Velvet Music",
-     "url": "https://www.velvetmusic.nl/en/collections/racoon",
-     "price": 22.99,
+     "shop": "Kroese",
+     "url": "https://www.kroese-online.nl/zoekresultaat?Artist=Racoon&sort=formaat",
+     "price": 25.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 27.94,
+     "total": 30.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "Artone Session",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Kroese",
+     "url": "https://www.kroese-online.nl/nieuw-binnen/cd-dvd-vinyl-releases-week-41/2021",
+     "price": 25.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 30.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -3132,270 +2832,6 @@
      },
      "thumb": null,
      "shop": "jpc",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-spijt-is-iets-voor-later-artone-session/hnum/11630721",
-     "price": 29.99,
-     "shipping": 0.0,
-     "shipping_estimated": false,
-     "total": 29.99,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Artone Session",
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Kroese Online",
-     "url": "https://www.kroese-online.nl/zoekresultaat?Artist=Racoon&sort=formaat",
-     "price": 25.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 30.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Kroese Online",
-     "url": "https://www.kroese-online.nl/nieuw-binnen/cd-dvd-vinyl-releases-week-41/2021",
-     "price": 25.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 30.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "platomania.nl",
-     "url": "https://www.platomania.nl/article/10242056/spijt_is_iets_voor_later_zwart/racoon",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Transparent Vinyl",
-      "key": "clear:#D9D2C4",
-      "colors": [
-       "#D9D2C4"
-      ],
-      "pattern": "clear"
-     },
-     "thumb": null,
-     "shop": "sounds-venlo.nl",
-     "url": "https://www.sounds-venlo.nl/8718627236529-4614131",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Transparent Vinyl",
-      "key": "clear:#D9D2C4",
-      "colors": [
-       "#D9D2C4"
-      ],
-      "pattern": "clear"
-     },
-     "thumb": null,
-     "shop": "sounds-venlo.nl",
-     "url": "https://www.sounds-venlo.nl/racoon-spijt-is-iets-voor-later-zwart-0194398875316",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "platomania.nl",
-     "url": "https://www.platomania.nl/article/11039551/spijt_is_iets_voor_later_artone_session_coloured/racoon",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Artone Session",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "platomania.nl",
-     "url": "https://www.platomania.nl/article/14018424/spijt_is_iets_voor_later/racoon",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/racoon",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Venlo",
-     "url": "https://www.sounds-venlo.nl/4696995-racoon-it-is-what-it-is--transparent-vinyl-",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platenzaak.nl",
-     "url": "https://www.platenzaak.nl/en/collections/racoon",
-     "price": 27.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 32.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "LP",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "jpc.de",
      "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-spijt-is-iets-voor-later/hnum/10746747",
      "price": 29.99,
      "shipping": 12.5,
@@ -3404,10 +2840,10 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "1 LP und 1 CD",
+     "edition": null,
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -3419,19 +2855,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/en/products/racoon-spijt-is-iets-voor-later-2-lps",
-     "price": 39.95,
-     "shipping": 4.95,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?lang=en",
+     "price": 29.99,
+     "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 44.9,
+     "total": 42.49,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "LP+CD",
+     "edition": null,
      "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "region": "EU",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -3443,19 +2879,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/en/products/racoon-spijt-is",
-     "price": 39.98,
-     "shipping": 4.95,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?lang=en",
+     "price": 29.99,
+     "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 44.93,
+     "total": 42.49,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "LP+CD",
+     "edition": null,
      "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "region": "EU",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -3467,7 +2903,127 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "fnac",
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?showcookieconsent=true",
+     "price": 29.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 42.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555",
+     "price": 29.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 42.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555",
+     "price": 29.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 42.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952542",
+     "price": 29.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 42.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "JPC",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-spijt-is-iets-voor-later/hnum/11679942",
+     "price": 29.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 42.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Fnac",
      "url": "https://www.fnac.com/a18798381/Racoon-Racoon-Spijt-Is-Iets-Voor-Later-Artone-Sessions-Vinyle-album",
      "price": 34.02,
      "shipping": 12.5,
@@ -3479,7 +3035,151 @@
      "edition": "Artone Sessions",
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?lang=en",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?lang=en",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?showcookieconsent=true",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Red Vinyl",
+      "key": "solid:#B3262E",
+      "colors": [
+       "#B3262E"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952542",
+     "price": 36.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 49.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Limited Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -3490,7 +3190,7 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 15,
+     "count": 12,
      "best": {
       "shop": "Records on Vinyl",
       "url": "https://recordsonvinyl.nl/collections/sony",
@@ -3500,17 +3200,17 @@
      "thumb": null
     },
     {
-     "label": "Transparent Vinyl",
-     "key": "clear:#D9D2C4",
+     "label": "Red Vinyl",
+     "key": "solid:#B3262E",
      "colors": [
-      "#D9D2C4"
+      "#B3262E"
      ],
-     "pattern": "clear",
-     "count": 2,
+     "pattern": "solid",
+     "count": 6,
      "best": {
-      "shop": "sounds-venlo.nl",
-      "url": "https://www.sounds-venlo.nl/8718627236529-4614131",
-      "total": 31.94,
+      "shop": "jpc",
+      "url": "https://jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555?lang=en",
+      "total": 49.49,
       "condition": "new"
      },
      "thumb": null
@@ -3534,19 +3234,19 @@
    "barcodes": [
     "0194399769010",
     "194399769119",
-    "194398875415"
+    "0194398875316"
    ],
    "discogs_url": "https://www.discogs.com/master/2328904",
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=2328904&ships_from=Netherlands&format=Vinyl",
    "search_log": [
     {
-     "url": "https://www.platomania.nl/article/9667577/spijt_is_iets_voor_later_transp_gratis_slipmat/racoon",
-     "shop": "platomania.nl",
+     "url": "https://www.velvetmusic.nl/en/collections/racoon",
+     "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/9667576/spijt_is_iets_voor_later/racoon",
-     "shop": "platomania.nl",
+     "url": "https://www.sounds-venlo.nl/8718627236529-4614131",
+     "shop": "sounds-venlo.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -3570,28 +3270,18 @@
      "reason": "geen europrijs op de pagina"
     },
     {
+     "url": "https://www.bol.com/be/nl/p/lp-racoon-till-monkeys-fly-lp/9200000057045498",
+     "shop": "bol.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
      "url": "https://www.bol.com/nl/nl/p/racoon-spijt-is-iets-voor-later-artone-session/9300000164554148",
      "shop": "bol.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/spijt-is-iets-voor-later/9300000049936541",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/p/racoon-spijt-is-iets-voor-later-artone-sessions/9300000097871840",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/p/racoon-it-is-what-it-is/9300000187593536",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/be/nl/p/lp-racoon-till-monkeys-fly-lp/9200000057045498",
-     "shop": "bol.com",
+     "url": "https://www.platenzaak.nl/en/collections/all/racoon-spijt-is-iets-voor-later",
+     "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -3600,22 +3290,27 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/b/racoon/2685885",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.platenzaak.nl/en/products/spijt-is-iets-voor-later-2lp",
      "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/racoon-spijt-is-iets-voor-later/9300000167109068",
+     "url": "https://www.bol.com/nl/nl/b/racoon/2685885",
      "shop": "bol.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-GH/records/item/racoon-it-is-what-it-is-1349755",
+     "url": "https://www.bol.com/nl/nl/p/spijt-is-iets-voor-later/9300000049936540",
+     "shop": "bol.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/Spijt-Iets-Voor-Later-Racoon/dp/B0CNC3BRQH",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.hhv.de/de-CH/records/artikel/racoon-it-is-what-it-is-1349755",
      "shop": "hhv.de",
      "reason": "geen europrijs op de pagina"
     },
@@ -3625,8 +3320,18 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en-GD/records/item/racoon-it-is-what-it-is-1349756",
+     "url": "https://www.getbackmusic.nl/en/products/racoon-spijt-is-iets-voor-later-lp-cd",
+     "shop": "getbackmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.hhv.de/en/records/artists/racoon-125423",
      "shop": "hhv.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.sounds.nl/detail/4204308/lp/racoon/spijt_is_iets_voor_later",
+     "shop": "sounds.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -3635,58 +3340,53 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.ibs.it/spijt-is-iets-voor-later-vinile-racoon/e/0194399769010?inventoryId=576523799",
-     "shop": "ibs.it",
+     "url": "https://www.racoon.nl/nieuws/archief/spijt-is-iets-voor-later",
+     "shop": "racoon.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/products/racoon-spijt-is-iets-voor-later-lp",
+     "url": "https://www.platomania.nl/article/10242056/spijt_is_iets_voor_later_zwart/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/13907536/spijt_is_iets_voor_later_artone_session/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/9667577/spijt_is_iets_voor_later_gratis_slipmat/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/9667577/spijt_is_iets_voor_later_transp_gratis_slipmat/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/11039551/spijt_is_iets_voor_later_artone_session_coloured/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/etalage/list/id/2439/backpacks",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platomania.nl/article/14832295/it_is_what_it_is_transparent_vinyl/racoon",
+     "shop": "platomania.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/products/racoon-spijt-is-iets-voor-later-lp",
      "shop": "velvetmusic.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.velvetmusic.nl/en/collections/racoon/products/racoon-spijt-is-iets-voor-later-artone-session-lp-1",
-     "shop": "velvetmusic.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.velvetmusic.nl/en/products/racoon-spijt-is-iets-voor-later-cd",
-     "shop": "velvetmusic.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.kroese-online.nl/nieuw-binnen/cd-dvd-vinyl-releases-week-2/2024?sort=alfabet&direction=down&tab=",
-     "shop": "kroese-online.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-here-we-go-stereo/hnum/11736751",
-     "shop": "jpc.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-till-monkeys-fly/hnum/11736884",
-     "shop": "jpc.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/racoon-it-is-what-it-is/hnum/11952555",
-     "shop": "jpc.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/s/15952532?searchtype=contributorId",
-     "shop": "jpc.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/s/iet",
-     "shop": "jpc.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/s/rapoon",
-     "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     }
    ],
@@ -3709,14 +3409,14 @@
     "condition": "new",
     "is_sale": true,
     "original_price": 24.95,
-    "edition": "LP+CD",
+    "edition": null,
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:50:02+00:00",
+   "checked": "2026-12-07T05:49:47+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:50:02+00:00",
+   "web_checked": "2026-12-07T05:49:47+00:00",
    "history": [
     {
      "date": "2026-11-23",
@@ -3725,6 +3425,11 @@
     },
     {
      "date": "2026-11-30",
+     "total": 24.9,
+     "shop": "Records on Vinyl"
+    },
+    {
+     "date": "2026-12-07",
      "total": 24.9,
      "shop": "Records on Vinyl"
     }
@@ -3748,98 +3453,8 @@
    "input": "Opposites - slapeloze nachten",
    "artist": "The Opposites",
    "title": "Slapeloze Nachten",
-   "offers": [
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Venlo",
-     "url": "https://www.sounds-venlo.nl/0602517769052-1843221",
-     "price": 36.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 41.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/0602517769250-2138876",
-     "price": 36.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 41.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/0602527376394-2619475",
-     "price": 36.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 41.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    }
-   ],
-   "variants": [
-    {
-     "label": "Zwart",
-     "key": "black",
-     "colors": [
-      "#161214"
-     ],
-     "pattern": "solid",
-     "count": 3,
-     "best": {
-      "shop": "Sounds Venlo",
-      "url": "https://www.sounds-venlo.nl/0602517769052-1843221",
-      "total": 41.94,
-      "condition": "new"
-     },
-     "thumb": null
-    }
-   ],
+   "offers": [],
+   "variants": [],
    "pressings": [],
    "cover": "https://i.discogs.com/FhUAQmj_EkIZM99zX_mBgTjDy398LIREWrYv-vLzo4E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzE4/MjctMTM1NjM0OTYy/Ni0zMjYxLmpwZWc.jpeg",
    "label": "TopNotch",
@@ -3853,54 +3468,44 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/collections/cds-hip-hop?page=3",
-     "shop": "velvetmusic.nl",
+     "url": "https://www.platomania.nl/article/2258620/slapeloze_nachten/opposites_the",
+     "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/opposites/9200000074019521",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/p/tops-tender-opposites/1000004012862349",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/hard-hout-lp",
+     "url": "https://www.platenzaak.nl/en/products/slapeloze-nachten-cd",
      "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.amazon.nl/Opposites-Slapeloze-Nachten/dp/B00BQ6G772",
-     "shop": "amazon.nl",
+     "url": "https://imusic.com/music/0602537347186/the-opposites-2024-slapeloze-nachten-cd",
+     "shop": "imusic.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/slapeloze-nachten/1000004013601538",
-     "shop": "bol.com",
+     "url": "https://www.whosampled.com/album/The-Opposites/Slapeloze-Nachten",
+     "shop": "whosampled.com",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/b/muziek-the-opposites/9165356+3132",
-     "shop": "bol.com",
+     "url": "https://www.muziekweb.nl/en/Link/JK181672/Slapeloze-nachten",
+     "shop": "muziekweb.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/2258620/slapeloze_nachten/opposites_the",
-     "shop": "platomania.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.muziekweb.nl/Link/JK181672/Slapeloze-nachten",
+     "shop": "muziekweb.nl",
+     "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/1874847/succesik_ben_twan/opposites_the",
-     "shop": "platomania.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.muziekweb.nl/Link/JK181672/Slapeloze-nachten?TrackID=JK181672-0003",
+     "shop": "muziekweb.nl",
+     "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/4705158-willem-spuug-van-god--zwart-vinyl-",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
+     "url": "https://www.puna.nl/the-opposites",
+     "shop": "puna.nl",
+     "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.platomania.nl/article/155604/begin_20/opposites_the",
@@ -3918,17 +3523,52 @@
      "reason": "geen LP van dit album herkend"
     },
     {
+     "url": "https://www.sounds-venlo.nl/0602517769250-2138876",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.sounds-venlo.nl/sef-de-leven-0602448165213",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.sounds-venlo.nl/0602517769052-1843221",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.sounds-venlo.nl/4786368-de-jeugd-van-tegenwoordig-leuk--wit-vinyl-20-jaar-jvtw-",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
      "url": "https://www.velvetmusic.nl/fr/collections/vendors?q=The+Opposites",
      "shop": "velvetmusic.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/products/the-opposites-slapeloze-nachten-cd",
+     "url": "https://www.sounds-venlo.nl/0602527376394-2619475",
+     "shop": "sounds-venlo.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/en/collections/vendors?q=The+Opposites",
      "shop": "velvetmusic.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
      "url": "https://www.platenzaak.nl/collections/alle-muziek?page=126",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.topnotch-shop.nl/products/man-in-nood-lp",
+     "shop": "topnotch-shop.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platenzaak.nl/collections/deals-op-topnotch-noahs-ark",
      "shop": "platenzaak.nl",
      "reason": "geen LP van dit album herkend"
     },
@@ -3943,48 +3583,15 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.topnotch-shop.nl/en",
-     "shop": "topnotch-shop.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/slapeloze-nachten-cd",
-     "shop": "platenzaak.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.groovespin.com/album/the-opposites-slapeloze-nachten-4605875",
-     "shop": "groovespin.com",
+     "url": "https://www.platomania.nl/article/16585862/insomnia/sor",
+     "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     }
    ],
-   "cheapest": {
-    "variant": {
-     "label": "Zwart",
-     "key": "black",
-     "colors": [
-      "#161214"
-     ],
-     "pattern": "solid"
-    },
-    "thumb": null,
-    "shop": "Sounds Venlo",
-    "url": "https://www.sounds-venlo.nl/0602517769052-1843221",
-    "price": 36.99,
-    "shipping": 4.95,
-    "shipping_estimated": true,
-    "total": 41.94,
-    "condition": "new",
-    "is_sale": false,
-    "original_price": null,
-    "edition": null,
-    "source": "web",
-    "region": "NL",
-    "seen": "2026-11-30"
-   },
-   "checked": "2026-11-30T05:50:44+00:00",
+   "cheapest": null,
+   "checked": "2026-12-07T05:50:29+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:50:44+00:00",
+   "web_checked": "2026-12-07T05:50:29+00:00",
    "history": [
     {
      "date": "2026-11-30",
@@ -4021,7 +3628,7 @@
      "edition": "180 gram",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4040,12 +3647,12 @@
      "shipping_estimated": true,
      "total": 29.94,
      "condition": "new",
-     "is_sale": true,
-     "original_price": 29.99,
+     "is_sale": false,
+     "original_price": null,
      "edition": "Limited Edition",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4069,7 +3676,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4081,19 +3688,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/article/5992829/tranquility_base_hotel_casino/arctic_monkeys",
-     "price": 26.99,
+     "shop": "Kroese",
+     "url": "https://www.kroese-online.nl/artiest/1283589/Arctic_Monkeys?sort=release",
+     "price": 25.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 31.94,
+     "total": 30.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "Standard LP Version",
+     "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4117,7 +3724,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4141,7 +3748,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4153,8 +3760,104 @@
       "pattern": "solid"
      },
      "thumb": null,
+     "shop": "vinyleers.com",
+     "url": "https://vinyleers.com/products/arctic-monkeys-who-the-fuck-are-arctic-monkeys-10",
+     "price": 27.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 32.94,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 28.99,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/arctic-monkeys",
+     "price": 29.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 34.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/collections/rock-pop/verkrijgbaar-vanaf-2018?page=3",
+     "price": 31.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 36.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/in-stock-1/vinyl-lp?page=509",
+     "price": 31.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 36.9,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Clear Vinyl",
+      "key": "clear:#D9D2C4",
+      "colors": [
+       "#D9D2C4"
+      ],
+      "pattern": "clear"
+     },
+     "thumb": null,
      "shop": "jpc.de",
-     "url": "https://jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204894",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204972",
      "price": 26.99,
      "shipping": 12.5,
      "shipping_estimated": true,
@@ -4162,10 +3865,34 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
+     "edition": "Limited-Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204888",
+     "price": 33.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 46.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
      "edition": "180g",
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -4176,7 +3903,7 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 6,
+     "count": 10,
      "best": {
       "shop": "Amazon.nl",
       "url": "https://www.amazon.nl/Tranquility-Hotel-Casino-Arctic-Monkeys/dp/B07CBF5P54",
@@ -4192,7 +3919,7 @@
       "#D9D2C4"
      ],
      "pattern": "clear",
-     "count": 1,
+     "count": 2,
      "best": {
       "shop": "Platomania",
       "url": "https://www.platomania.nl/article/5992828/tranquility_base_hotel_casino_ltd_clear_vinyl/arctic_monkeys",
@@ -4230,8 +3957,8 @@
    "label": "Domino",
    "barcodes": [
     "4523132131832",
-    "887828033959",
-    "7898324315725"
+    "887828033911",
+    "0887828033935"
    ],
    "discogs_url": "https://www.discogs.com/master/1360573",
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=1360573&ships_from=Netherlands&format=Vinyl",
@@ -4242,12 +3969,17 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/collections/arctic-monkeys?page=2",
+     "url": "https://www.velvetmusic.nl/en/products/arctic-monkeys-tranquility-base-hotel-casino-lp-1",
      "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/products/arctic-monkeys-tranquility-base-hotel-casino-lp-1",
+     "url": "https://www.velvetmusic.nl/en/collections/pop-music-lp?page=84&q=martigan",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/en/collections/vinyl-pop/products/arctic-monkeys-tranquility-base-hotel-casino-lp",
      "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -4257,8 +3989,38 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/arctic-monkeys-live-at-the-royal-albert-hall-0887828049028",
-     "shop": "sounds-venlo.nl",
+     "url": "https://www.platomania.nl/article/12811458/tranquility_base_hotel_casino/action-figures",
+     "shop": "platomania.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://vinyleers.com/en/products/arctic-monkeys-tranquility-base-hotel-casino-lp-album-mint-m",
+     "shop": "vinyleers.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/en/products/arctic-monkeys-tranquility-base-hotel",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://vinyleers.com/de/products/arctic-monkeys-tranquility-base-hotel-casino-lp-album-mint-m?pr_prod_strat=e5_desc&pr_rec_id=90ab4d98e&pr_rec_pid=9315195126109&pr_ref_pid=16279405494621&pr_seq=uniform",
+     "shop": "vinyleers.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/en/products/arctic-monkeys-car-lp",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://vinyleers.com/en/products/arctic-monkeys-tranquility-base-hotel-casino-cd-album-dig",
+     "shop": "vinyleers.com",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://vinyleers.com/products/arctic-monkeys-tranquility-base-hotel-casino-cd-album-dig?pr_prod_strat=e5_desc&pr_rec_id=b7f994351&pr_rec_pid=16279405494621&pr_ref_pid=9381941248349&pr_seq=uniform",
+     "shop": "vinyleers.com",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -4282,11 +4044,6 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Century-Presentations-MONKEYS-Platinum-TRANQUILITY/dp/B07H4MZX4X",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.amazon.nl/-/en/Arctic-Monkeys/dp/B07BZC8B8N",
      "shop": "amazon.nl",
      "reason": "geen europrijs op de pagina"
@@ -4297,64 +4054,64 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://jpc.de/s/amber+mallery",
+     "url": "https://www.amazon.nl/-/en/Century-Presentations-MONKEYS-Platinum-TRANQUILITY/dp/B07H4MZX4X",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/Arctic-Monkeys-Tranquility-Base-Hotel/dp/B07CDZ6F9H",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204972",
      "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://jpc.de/jpcng/home/kube/-/task/reviewer/reviewerId/1102854587",
+     "url": "https://www.getbackmusic.nl/en/products/arctic-monkeys-tranquility-base-hotel-casino-clear-vinyl",
+     "shop": "getbackmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.muziker.nl/arctic-monkeys-tranquility-base-hotel-casino-vinyl-lp",
+     "shop": "muziker.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/11113196",
      "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.jpc.de/jpcng/home/kube/-/task/reviewer/reviewerId/1005217901",
+     "url": "https://www.getbackmusic.nl/en/products/arctic-monkeys-tranquility-base-hotel-casino-vinyl",
+     "shop": "getbackmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.getbackmusic.nl/en/collections/arctic-monkeys",
+     "shop": "getbackmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204894",
      "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.arcticmonkeys.com/products/tranquility-base-hotel-and-casino-lp",
-     "shop": "arcticmonkeys.com",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8204894",
+     "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.dominomusic.com/releases/arctic-monkeys/tranquility-base-hotel-casino-2/exclusive-silver-lp",
-     "shop": "dominomusic.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.muziker.be/arctic-monkeys-tranquility-base-hotel-casino-vinyl-lp",
-     "shop": "muziker.be",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/arctic-monkeys-tranquility-base-hotel-casino/hnum/8208159",
+     "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.arcticmonkeys.com",
      "shop": "arcticmonkeys.com",
      "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platomania.nl/article/5992830/tranquility_base_hotel_casino/arctic_monkeys",
-     "shop": "platomania.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.sounds-venlo.nl/arctic-monkeys-tranquility-base-hotel-casino-4523132131214",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.sounds-venlo.nl/arctic-monkeys-suck-it-and-see-4523132131191",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.sounds-venlo.nl/arctic-monkeys-am-4523132131207",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.velvetmusic.nl/en/products/arctic-monkeys-tranquility-base-hotel-casino-lp",
-     "shop": "Velvet Music",
-     "reason": "uitverkocht"
     }
    ],
    "cheapest": {
@@ -4379,11 +4136,11 @@
     "edition": "180 gram",
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:51:20+00:00",
+   "checked": "2026-12-07T05:51:17+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:51:20+00:00",
+   "web_checked": "2026-12-07T05:51:17+00:00",
    "history": [
     {
      "date": "2026-11-23",
@@ -4392,6 +4149,11 @@
     },
     {
      "date": "2026-11-30",
+     "total": 27.9,
+     "shop": "Amazon.nl"
+    },
+    {
+     "date": "2026-12-07",
      "total": 27.9,
      "shop": "Amazon.nl"
     }
@@ -4414,6 +4176,54 @@
      },
      "thumb": null,
      "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/vinyl-lp",
+     "price": 24.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.9,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 39.95,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/verkrijgbaar-vanaf-2019",
+     "price": 24.95,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.9,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 39.95,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Records on Vinyl",
      "url": "https://recordsonvinyl.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
      "price": 24.95,
      "shipping": 4.95,
@@ -4425,7 +4235,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4437,31 +4247,7 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/carner-loyle-not-waving-but-drowning-0602577391965",
-     "price": 24.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 29.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "platomania.nl",
+     "shop": "Platomania",
      "url": "https://www.platomania.nl/article/6794313/not_waving_but_drowning/carner_loyle",
      "price": 24.99,
      "shipping": 4.95,
@@ -4473,7 +4259,79 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Sounds Venlo",
+     "url": "https://www.sounds-venlo.nl/carner-loyle-not-waving-but-drowning-0602577391965",
+     "price": 24.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Sounds Venlo",
+     "url": "https://www.sounds-venlo.nl/carner-loyle-hugo-indie-orange-vinyl-0602445610044",
+     "price": 24.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Sounds Venlo",
+     "url": "https://www.sounds-venlo.nl/carner-loyle-hugo-0602445609994",
+     "price": 24.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 29.94,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4497,7 +4355,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4509,8 +4367,8 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Recordstore Venlo",
-     "url": "https://www.sounds-venlo.nl/0602557276824-3645999",
+     "shop": "Velvet Music",
+     "url": "https://www.velvetmusic.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
      "price": 24.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -4521,7 +4379,55 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Platenzaak.nl",
+     "url": "https://platenzaak.nl/en/collections/hip-hop-op-vinyl?page=5",
+     "price": 27.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 32.94,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 32.99,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "Top Notch Shop",
+     "url": "https://www.topnotch-shop.nl/en/collections/loyle-carner",
+     "price": 27.99,
+     "shipping": 4.95,
+     "shipping_estimated": true,
+     "total": 32.94,
+     "condition": "new",
+     "is_sale": true,
+     "original_price": 32.99,
+     "edition": null,
+     "source": "web",
+     "region": "NL",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4545,7 +4451,7 @@
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4557,19 +4463,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Platenzaak.nl",
-     "url": "https://platenzaak.nl/en/products/not-waving-but-drowning-lp?pr_prod_strat=copurchase&pr_rec_id=78a7c1ec7&pr_rec_pid=8469532934492&pr_ref_pid=8422875169116&pr_seq=uniform",
-     "price": 32.99,
-     "shipping": 4.95,
+     "shop": "jpc",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046885",
+     "price": 26.99,
+     "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 37.94,
+     "total": 39.49,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": "Standard Edition",
+     "edition": "180g",
      "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "region": "EU",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4582,7 +4488,7 @@
      },
      "thumb": null,
      "shop": "jpc.de",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046885",
+     "url": "https://www.jpc.de/s/not+waving+but+drowning",
      "price": 26.99,
      "shipping": 12.5,
      "shipping_estimated": true,
@@ -4593,7 +4499,7 @@
      "edition": "180g",
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4605,19 +4511,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046886",
-     "price": 26.99,
+     "shop": "HHV",
+     "url": "https://www.hhv.de/en/records/item/loyle-carner-not-waving-but-drowning-648541",
+     "price": 28.69,
      "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 39.49,
+     "total": 41.19,
      "condition": "new",
-     "is_sale": false,
-     "original_price": 34.99,
-     "edition": "180g",
+     "is_sale": true,
+     "original_price": 40.99,
+     "edition": "Vinyl LP",
      "source": "web",
      "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -4629,43 +4535,19 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Velvet Music",
-     "url": "https://www.velvetmusic.nl/en/collections/vendors?q=Loyle+Carner",
-     "price": 34.99,
+     "shop": "Records on Vinyl",
+     "url": "https://recordsonvinyl.nl/de/collections/down-the-rabbit-hole-2026",
+     "price": 39.95,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 39.94,
+     "total": 44.9,
      "condition": "new",
-     "is_sale": false,
+     "is_sale": true,
      "original_price": null,
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "jpc.de",
-     "url": "https://jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046885",
-     "price": 34.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 47.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "180g",
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -4676,10 +4558,10 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 11,
+     "count": 16,
      "best": {
       "shop": "Records on Vinyl",
-      "url": "https://recordsonvinyl.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
+      "url": "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/vinyl-lp",
       "total": 29.9,
       "condition": "new"
      },
@@ -4720,13 +4602,18 @@
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=1539847&ships_from=Netherlands&format=Vinyl",
    "search_log": [
     {
-     "url": "https://www.velvetmusic.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
+     "url": "https://www.velvetmusic.nl/en/collections/vendors?q=Loyle+Carner",
      "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.platomania.nl/article/11954930/hugo_indie_orange_vinyl/carner_loyle",
-     "shop": "platomania.nl",
+     "url": "https://www.velvetmusic.nl/en/collections/hip-hop?page=5",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/collections/vendors?q=Loyle+Carner",
+     "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -4740,33 +4627,8 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.bol.com/nl/nl/p/loyle-carner-not-waving-but-drowning/9200000108252475",
+     "url": "https://www.bol.com/nl/nl/p/not-waving-but-drowning/9200000108252633",
      "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/-/en/Not-Waving-Drowning-Loyle-Carner/dp/B07NN37WH3",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/-/en/Not-Waving-Drowning-Loyle-Carner/dp/B07NN2MDMK",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/Not-Waving-Drowning-Loyle-Carner/dp/B07NN37WH3",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/item/loyle-carner-not-waving-but-drowning-646705",
-     "shop": "hhv.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.muziker.nl/loyle-carner-not-waving-but-drowning-lp",
-     "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -4775,18 +4637,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.jpc.de/s/145970022?searchtype=contributorId",
-     "shop": "jpc.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.jpc.de/s/not+waving+but+drowning",
-     "shop": "jpc.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
      "url": "https://www.jpc.de/s/Loyle%20Carner%20Not%20waving,%20but%20drowning",
      "shop": "jpc.de",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.muziker.nl/loyle-carner-not-waving-but-drowning-lp",
+     "shop": "muziker.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -4795,33 +4652,38 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/carner-loyle-hugo-indie-orange-vinyl-0602445610044",
-     "shop": "sounds-venlo.nl",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
      "url": "https://www.sounds-venlo.nl/4824563-carner-loyle-hopefully--clear-vinyl-",
      "shop": "sounds-venlo.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.sounds-venlo.nl/carner-loyle-hugo-0602445609994",
-     "shop": "sounds-venlo.nl",
+     "url": "https://www.platomania.nl/article/11954930/hugo_indie_orange_vinyl/carner_loyle",
+     "shop": "platomania.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.velvetmusic.nl/en/collections/hip-hop?page=5",
-     "shop": "velvetmusic.nl",
+     "url": "https://recordsonvinyl.nl/en/collections/in-stock-1/nederland?page=318",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.velvetmusic.nl/collections/vendors?q=Loyle+Carner",
-     "shop": "velvetmusic.nl",
+     "url": "https://recordsonvinyl.nl/en/collections/cadeau-ideeen-2025/nederland?page=418",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.platenzaak.nl/en/products/not-waving-but-drowning-lp?_pos=1&_sid=93657280d&_ss=r",
-     "shop": "platenzaak.nl",
+     "url": "https://recordsonvinyl.nl/de/collections/rock-pop/pop?page=23",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/cadeau-idee-1?page=96",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/es/collections/cadeau-ideeen-2025/nederland?page=329",
+     "shop": "recordsonvinyl.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
@@ -4830,7 +4692,22 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Hopefully-Loyle-Carner/dp/B0F5FZQJ6X",
+     "url": "https://www.platenzaak.nl/en/products/not-waving-but-drowning-lp?_pos=1&_sid=93657280d&_ss=r",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://platenzaak.nl/en/products/not-waving-but-drowning-lp?pr_prod_strat=copurchase&pr_rec_id=78a7c1ec7&pr_rec_pid=8469532934492&pr_ref_pid=8422875169116&pr_seq=uniform",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/collections/hip-hop-op-vinyl?page=5",
+     "shop": "platenzaak.nl",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.amazon.nl/-/en/YesterdayS-Gone-Loyle-Carner/dp/B01N0F1W7L",
      "shop": "amazon.nl",
      "reason": "geen LP van dit album herkend"
     },
@@ -4840,33 +4717,38 @@
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/loyle-carner-hopefully-white-label-edition-1432190",
-     "shop": "hhv.de",
+     "url": "https://www.topnotch-shop.nl/en/collections/all?page=13",
+     "shop": "topnotch-shop.nl",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/loyle-carner-hugo-black-vinyl-edition-939713",
-     "shop": "hhv.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/item/loyle-carner-hopefully-indie-rose-vinyl-edition-1255969",
-     "shop": "hhv.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.hhv.de/en/records/item/loyle-carner-not-waving-but-drowning-648541",
-     "shop": "hhv.de",
-     "reason": "geen LP van dit album herkend"
-    },
-    {
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-hopefully/hnum/12275946",
+     "url": "https://jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046885",
      "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     },
     {
-     "url": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/vinyl-pop/m2455011392-loyle-carner-not-waving-but-drowning-lp-sealed",
-     "shop": "marktplaats.nl",
+     "url": "https://www.jpc.de/jpcng/simple/detail/-/art/loyle-carner-hugo/hnum/11420676",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/s/145970022?searchtype=contributorId",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/s/not+waving",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-hugo/hnum/11027030",
+     "shop": "jpc.de",
+     "reason": "geen LP van dit album herkend"
+    },
+    {
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/loyle-carner-not-waving-but-drowning/hnum/9046886",
+     "shop": "jpc.de",
      "reason": "geen LP van dit album herkend"
     }
    ],
@@ -4881,7 +4763,7 @@
     },
     "thumb": null,
     "shop": "Records on Vinyl",
-    "url": "https://recordsonvinyl.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
+    "url": "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/vinyl-lp",
     "price": 24.95,
     "shipping": 4.95,
     "shipping_estimated": true,
@@ -4892,11 +4774,11 @@
     "edition": null,
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:52:21+00:00",
+   "checked": "2026-12-07T05:52:25+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:52:21+00:00",
+   "web_checked": "2026-12-07T05:52:25+00:00",
    "history": [
     {
      "date": "2026-11-23",
@@ -4907,12 +4789,17 @@
      "date": "2026-11-30",
      "total": 29.9,
      "shop": "Records on Vinyl"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 29.9,
+     "shop": "Records on Vinyl"
     }
    ],
    "lowest_ever": 29.9,
    "last_notified_total": 29.9,
    "last_deal": {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "reasons": [
      "als aanbieding gemarkeerd bij Records on Vinyl, was € 39,95"
     ],
@@ -4920,7 +4807,8 @@
    },
    "notified_sale_urls": [
     "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/verkrijgbaar-vanaf-2019",
-    "https://recordsonvinyl.nl/en/products/loyle-carner-not-waving-but-drowning-lp"
+    "https://recordsonvinyl.nl/en/products/loyle-carner-not-waving-but-drowning-lp",
+    "https://recordsonvinyl.nl/en/collections/down-the-rabbit-hole-2026/vinyl-lp"
    ]
   },
   "mwus749utun2": {
@@ -4930,88 +4818,16 @@
    "offers": [
     {
      "variant": {
-      "label": "Zwart",
-      "key": "black",
+      "label": "Marble Blue",
+      "key": "marble:#2E5FA8",
       "colors": [
-       "#161214"
+       "#2E5FA8"
       ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platenzaak.nl",
-     "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-lp",
-     "price": 6.95,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 11.9,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885812",
-     "price": 26.99,
-     "shipping": 0.0,
-     "shipping_estimated": false,
-     "total": 26.99,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Kroese",
-     "url": "https://www.kroese-online.nl?OnlineMailing=1548",
-     "price": 24.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 29.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
+      "pattern": "marble"
      },
      "thumb": null,
      "shop": "Platomania",
-     "url": "https://www.platomania.nl/article/17013514/dopamine_chamber_black_vinyl/fontaines_dc",
+     "url": "https://www.platomania.nl/article/17013516/dopamine_chamber_marble_blue_indie_exclusive/fontaines_dc",
      "price": 26.99,
      "shipping": 4.95,
      "shipping_estimated": true,
@@ -5019,82 +4835,10 @@
      "condition": "new",
      "is_sale": false,
      "original_price": null,
-     "edition": null,
+     "edition": "Indie Exclusive",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "PlatoMania",
-     "url": "https://www.platomania.nl/artiest/fontaines_dc",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Platomania",
-     "url": "https://www.platomania.nl/fontaines-dc-dopamine-chamber",
-     "price": 26.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 31.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": 29.99,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Amazon.nl",
-     "url": "https://www.amazon.nl/fontaines-dc-cd/s?k=fontaines+dc+cd",
-     "price": 28.64,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 33.59,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -5108,17 +4852,17 @@
      "thumb": null,
      "shop": "Amazon.nl",
      "url": "https://www.amazon.nl/fontaines-d-c/s?k=fontaines+d.c",
-     "price": 28.64,
+     "price": 28.93,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 33.59,
+     "total": 33.88,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
      "edition": null,
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -5130,43 +4874,67 @@
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/en/products/fontaines-d-c-dopamine-chamber-lp-mc-copy",
-     "price": 29.95,
+     "shop": "vinyleers.com",
+     "url": "https://vinyleers.com/collections/nieuw-toggle-copy?page=8",
+     "price": 31.49,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 34.9,
+     "total": 36.44,
      "condition": "new",
      "is_sale": true,
-     "original_price": 34.95,
-     "edition": "Indie Only Version",
+     "original_price": 33.99,
+     "edition": "Ltd",
      "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     },
     {
      "variant": {
-      "label": "Blue Vinyl",
-      "key": "solid:#2E5FA8",
+      "label": "Zwart",
+      "key": "black",
       "colors": [
-       "#2E5FA8"
+       "#161214"
       ],
       "pattern": "solid"
      },
      "thumb": null,
-     "shop": "Sounds Venlo",
-     "url": "https://www.sounds-venlo.nl/4925362-fontaines-d.c.-dopamine-chamber--blue-vinyl-",
-     "price": 29.99,
-     "shipping": 4.95,
+     "shop": "jpc.de",
+     "url": "https://www.jpc.de/s/fontaines+d.+c.",
+     "price": 26.99,
+     "shipping": 12.5,
      "shipping_estimated": true,
-     "total": 34.94,
+     "total": 39.49,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
      "edition": null,
      "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
+     "region": "EU",
+     "seen": "2026-12-07"
+    },
+    {
+     "variant": {
+      "label": "Zwart",
+      "key": "black",
+      "colors": [
+       "#161214"
+      ],
+      "pattern": "solid"
+     },
+     "thumb": null,
+     "shop": "HHV",
+     "url": "https://www.hhv.de/en/records/item/fontaines-d-c-skinty-fia-1333802",
+     "price": 39.99,
+     "shipping": 12.5,
+     "shipping_estimated": true,
+     "total": 52.49,
+     "condition": "new",
+     "is_sale": false,
+     "original_price": null,
+     "edition": "Deluxe Cover 2LP + Poster Edition",
+     "source": "web",
+     "region": "EU",
+     "seen": "2026-12-07"
     },
     {
      "variant": {
@@ -5179,306 +4947,18 @@
      },
      "thumb": null,
      "shop": "Platomania",
-     "url": "https://www.platomania.nl/article/17013513/dopamine_chamber/fontaines_dc",
-     "price": 29.99,
+     "url": "https://www.platomania.nl/article/17464731/dopamine_chamber_2lp_deluxe_45rpm/fontaines_dc",
+     "price": 49.99,
      "shipping": 4.95,
      "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Blue",
-      "key": "solid:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "PlatoMania",
-     "url": "https://www.platomania.nl/artiest/fontaines_dc",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Marble Blue",
-      "key": "marble:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "marble"
-     },
-     "thumb": null,
-     "shop": "PlatoMania",
-     "url": "https://www.platomania.nl/article/17013516/dopamine_chamber_marble_blue_indie_exclusive/fontaines_dc",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Indie Exclusive",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Blue",
-      "key": "solid:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "PlatoMania",
-     "url": "https://www.platomania.nl/article/17013515/dopamine_chamber_blue_vinyl/fontaines_dc",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Blue",
-      "key": "solid:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "PlatoMania",
-     "url": "https://www.platomania.nl/article/14478301/romance_black_vinyl/fontaines_dc",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Blue Vinyl",
-      "key": "solid:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "North End Haarlem",
-     "url": "https://www.northendhaarlem.nl/a-137932923/week-42/fontaines-d-c-dopamine-chamber-lp-blue-vinyl",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Marmer Blue Vinyl",
-      "key": "marble:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "marble"
-     },
-     "thumb": null,
-     "shop": "North End Haarlem",
-     "url": "https://www.northendhaarlem.nl/a-137932893/week-42/fontaines-d-c-dopamine-chamber-lp-marmer-blue-vinyl",
-     "price": 29.99,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 34.94,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Vinyleers",
-     "url": "https://vinyleers.com/collections/nieuw-toggle-copy?page=8",
-     "price": 31.49,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 36.44,
-     "condition": "new",
-     "is_sale": true,
-     "original_price": 33.99,
-     "edition": "Ltd",
-     "source": "web",
-     "region": "NL",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885810",
-     "price": 26.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 39.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Blue Marble Vinyl",
-      "key": "marble:#2E5FA8",
-      "colors": [
-       "#2E5FA8"
-      ],
-      "pattern": "marble"
-     },
-     "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885813",
-     "price": 26.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 39.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": "Limited Edition",
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885819",
-     "price": 26.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 39.49,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "JPC",
-     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885815",
-     "price": 26.99,
-     "shipping": 12.5,
-     "shipping_estimated": true,
-     "total": 39.49,
+     "total": 54.94,
      "condition": "new",
      "is_sale": false,
      "original_price": null,
      "edition": "Limited Deluxe Poster Edition",
      "source": "web",
-     "region": "EU",
-     "seen": "2026-11-30"
-    },
-    {
-     "variant": {
-      "label": "Zwart",
-      "key": "black",
-      "colors": [
-       "#161214"
-      ],
-      "pattern": "solid"
-     },
-     "thumb": null,
-     "shop": "Records on Vinyl",
-     "url": "https://recordsonvinyl.nl/en/products/fontaines-d-c-dopamine-chamber-lp-1",
-     "price": 34.95,
-     "shipping": 4.95,
-     "shipping_estimated": true,
-     "total": 39.9,
-     "condition": "new",
-     "is_sale": false,
-     "original_price": null,
-     "edition": null,
-     "source": "web",
      "region": "NL",
-     "seen": "2026-11-30"
+     "seen": "2026-12-07"
     }
    ],
    "variants": [
@@ -5489,27 +4969,11 @@
       "#161214"
      ],
      "pattern": "solid",
-     "count": 15,
-     "best": {
-      "shop": "Platenzaak.nl",
-      "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-lp",
-      "total": 11.9,
-      "condition": "new"
-     },
-     "thumb": null
-    },
-    {
-     "label": "Blue Vinyl",
-     "key": "solid:#2E5FA8",
-     "colors": [
-      "#2E5FA8"
-     ],
-     "pattern": "solid",
      "count": 5,
      "best": {
-      "shop": "Sounds Venlo",
-      "url": "https://www.sounds-venlo.nl/4925362-fontaines-d.c.-dopamine-chamber--blue-vinyl-",
-      "total": 34.94,
+      "shop": "Amazon.nl",
+      "url": "https://www.amazon.nl/fontaines-d-c/s?k=fontaines+d.c",
+      "total": 33.88,
       "condition": "new"
      },
      "thumb": null
@@ -5521,11 +4985,11 @@
       "#2E5FA8"
      ],
      "pattern": "marble",
-     "count": 3,
+     "count": 1,
      "best": {
-      "shop": "PlatoMania",
+      "shop": "Platomania",
       "url": "https://www.platomania.nl/article/17013516/dopamine_chamber_marble_blue_indie_exclusive/fontaines_dc",
-      "total": 34.94,
+      "total": 31.94,
       "condition": "new"
      },
      "thumb": null
@@ -5539,78 +5003,114 @@
       "#161214"
      ],
      "pattern": "solid",
-     "thumb": "https://i.discogs.com/d3Mwe1z7DmqpO48EejZgtwo47XFUKs8H4NEldlmuvVQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzMw/NjQ4LTE3OTIwOTA0/ODEtMjI5MC5qcGVn.jpeg",
+     "thumb": "https://i.discogs.com/-1MP0KBaqBwjGGxdcX8Qnn7zqSln8x9m8h3FfmPoBpg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjYw/NzIxLTE3OTE1NDcx/MDAtODY2MS5qcGVn.jpeg",
      "year": "2026",
      "country": "Worldwide"
     }
    ],
-   "cover": "https://i.discogs.com/qmUrzX3ht5lPXR84rG4ovJnxVqQbgQ_lE9BHCgQPaHQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjYw/NzIxLTE3OTE1NDcx/MDAtODY2MS5qcGVn.jpeg",
+   "cover": "https://i.discogs.com/sBv3wlDjsoHxYRQ6SzYtdCFMS_ilSYli9BZqrCm1KCg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzM5/MTM1LTE3OTIxNjYz/MjItNzA2MC5qcGVn.jpeg",
    "label": "XL Recordings",
    "barcodes": [
+    "191404167335",
     "191404167304",
-    "4582616204134"
+    "191404167380"
    ],
    "discogs_url": "https://www.discogs.com/master/4371882",
    "discogs_nl_url": "https://www.discogs.com/sell/list?master_id=4371882&ships_from=Netherlands&format=Vinyl",
    "search_log": [
+    {
+     "url": "https://www.velvetmusic.nl/fr/products/fontaines-d-c-dopamine-chamber-marble-blue-coloured-vinyl-strictly-limited-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.velvetmusic.nl/en/products/fontaines-d-c-dopamine-chamber-marble-blue-coloured-vinyl-strictly-limited-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
     {
      "url": "https://www.velvetmusic.nl/en/collections/fontaines-d-c",
      "shop": "velvetmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/4925361-fontaines-d.c.-dopamine-chamber-black-vinyl",
-     "shop": "sounds-venlo.nl",
+     "url": "https://www.platomania.nl/fontaines-dc-dopamine-chamber",
+     "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.sounds-venlo.nl/4925364-fontaines-d.c.-dopamine-chamber--marble-blue-indie-exclusive-",
-     "shop": "sounds-venlo.nl",
+     "url": "https://www.platomania.nl/artiest/fontaines_dc",
+     "shop": "platomania.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/en/products/fontaines-d-c-dopamine-chamber-lp-2",
+     "url": "https://www.velvetmusic.nl/products/fontaines-d-c-dopamine-chamber-lp",
+     "shop": "velvetmusic.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/en/products/fontaines-d-c-dopamine-chamber-lp-mc-copy",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/products/fontaines-d-c-dopamine-chamber-lp-album-ltd-blu",
-     "shop": "vinyleers.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://vinyleers.com/products/fontaines-d-c-dopamine-chamber-lp-album",
-     "shop": "vinyleers.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://recordsonvinyl.nl/collections/extra-info-limited-edition?page=2",
+     "url": "https://recordsonvinyl.nl/en/collections/vinyl-lp",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/collections/extra-info-limited-edition/nederland",
+     "url": "https://recordsonvinyl.nl/en/products/fontaines-d-c-dopamine-chamber-lp-1",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/en/collections/metal-vandaag-toegevoegd-copy?page=2",
+     "url": "https://www.northendhaarlem.nl/a-137932893/week-42/fontaines-d-c-dopamine-chamber-lp-marmer-blue-vinyl",
+     "shop": "northendhaarlem.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/vinyl-lp",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://recordsonvinyl.nl/collections/concerten-deze-week",
+     "url": "https://www.kroese-online.nl?OnlineMailing=1539",
+     "shop": "kroese-online.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/collections/preorders-oktober-2026/vinyl-lp",
      "shop": "recordsonvinyl.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://vinyleers.com/en/products/fontaines-d-c-dopamine-chamber-lp-album-1",
-     "shop": "vinyleers.com",
+     "url": "https://recordsonvinyl.nl/collections/prioreleases-najaar-2026",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://recordsonvinyl.nl/en/collections/de-vinyl-top-25-van-week-30-2025",
+     "shop": "recordsonvinyl.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/-/en/Fontaines-Dopamine-Chamber-Vinyl-Zwart/dp/B0HDSRCPY6",
+     "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.amazon.nl/Fontaines-Dopamine-Chamber-Vinyl-Zwart/dp/B0HDSRCPY6/ref=pd_aw_sim_m_sccl_2_3/000-0000000-0000000?pd_rd_w=n55kZ&content-id=amzn1.sym.9838051e-3019-4424-b20b-9adc23bb98bb&pf_rd_p=9838051e-3019-4424-b20b-9adc23bb98bb&pf_rd_r=NHPB6JF3EZ3WP3CCMSP3&pd_rd_wg=reC8p&pd_rd_r=70ae8c00-ddfd-4900-86c0-f30f3ef58157&pd_rd_i=B0HDSRCPY6&psc=1",
+     "shop": "amazon.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
      "url": "https://www.amazon.nl/-/en/Fontaines-Dopamine-Chamber-Vinyl-Zwart/dp/B0HDSRCPY6/ref=pd_aw_sim_m_sccl_2_3/000-0000000-0000000?pd_rd_w=5NmgJ&content-id=amzn1.sym.9838051e-3019-4424-b20b-9adc23bb98bb&pf_rd_p=9838051e-3019-4424-b20b-9adc23bb98bb&pf_rd_r=50RZYSAT4ZBEBR3C0JC9&pd_rd_wg=H1hCh&pd_rd_r=de61a1e0-1d62-4e74-a4f0-44c2bc4ad651&pd_rd_i=B0HDSRCPY6&psc=1",
      "shop": "amazon.nl",
+     "reason": "geen europrijs op de pagina"
+    },
+    {
+     "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-lp",
+     "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -5624,32 +5124,7 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.amazon.nl/-/en/Days-Get-Dark-Arab-Strap/dp/B08P4S8TWM",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.amazon.nl/Romance-Fontaines-D-C/dp/B0D12F5KZY",
-     "shop": "amazon.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-cd",
-     "shop": "platenzaak.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/collections/alle-best-sellers/products/dopamine-chamber-blue-lp",
-     "shop": "platenzaak.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.bol.com/nl/nl/b/fontaines-d-c/600119072",
-     "shop": "bol.com",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-cassette?_pos=4&_sid=1ffc35ae1&_ss=r&_fid=229b4209d",
+     "url": "https://www.platenzaak.nl/en/collections/all/fontaines-d-c-dopamine-chamber",
      "shop": "platenzaak.nl",
      "reason": "geen europrijs op de pagina"
     },
@@ -5659,8 +5134,8 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.getbackmusic.nl/en/products/fontaines-d-c-dopamine-chamber-blue-vinyl-lp",
-     "shop": "getbackmusic.nl",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885813",
+     "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -5669,13 +5144,13 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/records/item/fontaines-d-c-dopamine-chamber-black-vinyl-edition-1445664",
-     "shop": "hhv.de",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885819",
+     "shop": "jpc.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/en/catalog/fontaines-d-c-dopamine-chamber-D2I1SP29662",
-     "shop": "hhv.de",
+     "url": "https://www.getbackmusic.nl/en/products/fontaines-d-c-dopamine-chamber-blue-vinyl-lp",
+     "shop": "getbackmusic.nl",
      "reason": "geen europrijs op de pagina"
     },
     {
@@ -5684,53 +5159,43 @@
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.hhv.de/records/artikel/fontaines-d-c-dopamine-chamber-deluxe-cover-2lp-poster-edition-1445666",
+     "url": "https://www.hhv.de/de-CH/records/artikel/fontaines-d-c-dopamine-chamber-1445664",
      "shop": "hhv.de",
      "reason": "geen europrijs op de pagina"
     },
     {
-     "url": "https://www.muziker.nl/fontaines-d-c-dopamine-chamber-limited-edition-blue-coloured-lp",
-     "shop": "muziker.nl",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.jpc.de/s/fontaines+d.+c.",
+     "url": "https://www.jpc.de/jpcng/poprock/detail/-/art/fontaines-d-c-dopamine-chamber/hnum/12885815",
      "shop": "jpc.de",
-     "reason": "geen europrijs op de pagina"
-    },
-    {
-     "url": "https://www.hhv.de/en-SE/records/item/fontaines-d-c-dopamine-chamber-1445667",
-     "shop": "hhv.de",
      "reason": "geen europrijs op de pagina"
     }
    ],
    "cheapest": {
     "variant": {
-     "label": "Zwart",
-     "key": "black",
+     "label": "Marble Blue",
+     "key": "marble:#2E5FA8",
      "colors": [
-      "#161214"
+      "#2E5FA8"
      ],
-     "pattern": "solid"
+     "pattern": "marble"
     },
     "thumb": null,
-    "shop": "Platenzaak.nl",
-    "url": "https://www.platenzaak.nl/en/products/dopamine-chamber-lp",
-    "price": 6.95,
+    "shop": "Platomania",
+    "url": "https://www.platomania.nl/article/17013516/dopamine_chamber_marble_blue_indie_exclusive/fontaines_dc",
+    "price": 26.99,
     "shipping": 4.95,
     "shipping_estimated": true,
-    "total": 11.9,
+    "total": 31.94,
     "condition": "new",
     "is_sale": false,
     "original_price": null,
-    "edition": null,
+    "edition": "Indie Exclusive",
     "source": "web",
     "region": "NL",
-    "seen": "2026-11-30"
+    "seen": "2026-12-07"
    },
-   "checked": "2026-11-30T05:53:19+00:00",
+   "checked": "2026-12-07T05:53:17+00:00",
    "error": null,
-   "web_checked": "2026-11-30T05:53:19+00:00",
+   "web_checked": "2026-12-07T05:53:17+00:00",
    "history": [
     {
      "date": "2026-11-24",
@@ -5741,6 +5206,11 @@
      "date": "2026-11-30",
      "total": 11.9,
      "shop": "Platenzaak.nl"
+    },
+    {
+     "date": "2026-12-07",
+     "total": 31.94,
+     "shop": "Platomania"
     }
    ],
    "lowest_ever": 11.9,
